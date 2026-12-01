@@ -1,1 +1,922 @@
 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Láminas acanaladas y perfiles especiales para techos industriales y residenciales. Cotiza con Láminas Especializadas y consulta envíos en México.">
+<meta name="theme-color" content="#AE1916">
+<title>Láminas Especializadas — Lámina Acanalada y Perfiles para Techo</title>
+<script>document.documentElement.classList.add('u-pre');setTimeout(function(){document.documentElement.classList.remove('u-pre')},4000)</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--red:#AE1916;--hot:#E0302A;--ink:#1d1e20;--ink2:#2a2b2e;--steel:#b8b8b8;--bone:#f3f3f3;--gray:#777;--line:#ddd;
+--d:'Big Shoulders Display','Arial Narrow',sans-serif;--b:'Schibsted Grotesk',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{font-family:var(--b);color:var(--ink);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased;padding-top:env(safe-area-inset-top,0px);overflow-x:hidden}
+h1,h2,h3,h4{font-family:var(--d);line-height:.95;letter-spacing:.005em}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+section{padding:96px 0}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.eyebrow{color:var(--red);font-weight:600;font-size:.9rem;margin-bottom:12px}
+.dark .eyebrow{color:var(--steel)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font:600 .95rem var(--b);padding:15px 26px;border-radius:999px;border:0;cursor:pointer;position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s;will-change:transform}
+.btn-primary{background:var(--red);color:#fff;box-shadow:0 10px 28px rgba(174,25,22,.35)}
+.btn-primary::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.35) 50%,transparent 65%);transform:translateX(-120%);transition:transform .7s}
+.btn-primary:hover::after{transform:translateX(120%)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:#fff;color:var(--ink)}
+.btn-line{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+.wa{width:17px;height:17px;flex:none}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(174,25,22,.96);backdrop-filter:blur(10px);border-bottom:1px solid #8E1512}
+.nav-row{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand actions" "nav nav";align-items:center;gap:8px 24px;padding-top:8px;padding-bottom:8px}
+.brand{grid-area:brand;display:flex}
+.brand img{width:min(420px,calc(100vw - 40px));height:68px;object-fit:cover;object-position:center}
+nav{grid-area:nav}
+nav ul{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 30px;list-style:none}
+nav a{font-size:.92rem;font-weight:500;color:#fff;opacity:.85;position:relative;padding:2px 0}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .3s}
+nav a:hover{opacity:1}nav a:hover::after{transform:scaleX(1)}
+.header-right{grid-area:actions;display:flex;align-items:center;gap:18px}
+.phone-link{font-weight:600;font-size:.92rem;color:#fff}
+.header-right .btn-primary{background:#fff;color:var(--red);box-shadow:none;padding:11px 20px}
+@media(max-width:900px){.phone-link{display:none}}
+@media(max-width:700px){.nav-row{grid-template-columns:1fr;grid-template-areas:"brand" "actions" "nav";justify-items:center}nav ul{gap:6px 16px}}
+
+/* hero */
+.dark{background:var(--ink);color:#fff}
+.hero{position:relative;padding:0;overflow:hidden;min-height:calc(100svh - 120px);display:flex;flex-direction:column;justify-content:center}
+#ribs{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(29,30,32,.92) 0%,rgba(29,30,32,.55) 48%,rgba(29,30,32,.1) 100%);pointer-events:none}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding-top:56px;padding-bottom:40px}
+.hero h1{font-size:clamp(3.6rem,9vw,8rem);font-weight:900;text-transform:uppercase;margin-bottom:24px}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .ln span{display:block;transform:translateY(105%);animation:rise 1s cubic-bezier(.2,.8,.15,1) forwards}
+.hero h1 .ln:nth-child(2) span{animation-delay:.12s;color:var(--hot)}
+.hero h1 .ln:nth-child(3) span{animation-delay:.24s}
+@keyframes rise{to{transform:none}}
+.lead{max-width:44ch;color:#d4d4d4;font-size:1.08rem;margin-bottom:28px;opacity:0;animation:fade .9s .6s forwards}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;opacity:0;animation:fade .9s .75s forwards}
+@keyframes fade{to{opacity:1}}
+.hero-badges{list-style:none;margin-top:30px;display:grid;gap:8px;font-size:.9rem;color:#cfcfcf;opacity:0;animation:fade .9s .9s forwards}
+.hero-badges li::before{content:"";display:inline-block;width:18px;height:2px;background:var(--hot);vertical-align:middle;margin-right:12px}
+.stack{position:relative;height:min(520px,60vw);perspective:1100px}
+.stack a{position:absolute;display:block;border-radius:6px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.12);transition:transform .25s ease-out;will-change:transform;opacity:0;animation:fade 1s forwards}
+.stack img{width:100%;height:100%;object-fit:cover}
+.stack .s1{width:78%;height:62%;right:0;top:0;animation-delay:.35s}
+.stack .s2{width:56%;height:42%;left:0;top:38%;animation-delay:.5s}
+.stack .s3{width:50%;height:36%;right:6%;bottom:0;animation-delay:.65s}
+.trust{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.15);background:rgba(29,30,32,.7);backdrop-filter:blur(6px)}
+.trust div{padding:22px 28px;border-right:1px solid rgba(255,255,255,.12)}
+.trust div:last-child{border:0}
+.trust b{display:block;font:800 1.9rem var(--d);color:#fff}
+.trust span{font-size:.82rem;color:var(--steel)}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.stack{height:340px}.hero::after{background:linear-gradient(180deg,rgba(29,30,32,.9),rgba(29,30,32,.6))}.trust{grid-template-columns:1fr 1fr}.trust div{border-bottom:1px solid rgba(255,255,255,.12)}}
+
+/* marcas */
+.marcas{background:var(--steel);padding:1.4rem 0;overflow:hidden}
+.marcas-track{display:flex;align-items:center;width:max-content;animation:scroll 28s linear infinite}
+.marcas-set{display:flex;align-items:center;gap:44px;padding-right:44px}
+.marcas img{height:46px;width:auto;object-fit:contain}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* showcase */
+.sec-head{max-width:640px;margin-bottom:44px}
+.sec-head h2{font-size:clamp(2.6rem,5vw,4.4rem);font-weight:800;text-transform:uppercase;margin-bottom:14px}
+.sec-head p{color:var(--gray)}
+.dark .sec-head p{color:#c8c8c8}
+.show{display:grid;grid-template-columns:240px minmax(0,1fr);gap:32px;align-items:start}
+.plist{list-style:none;position:sticky;top:130px;border-left:2px solid var(--line)}
+.plist button{display:block;width:100%;text-align:left;background:none;border:0;padding:11px 18px;margin-left:-2px;border-left:2px solid transparent;font:800 1.5rem var(--d);color:#9a9a9a;cursor:pointer;transition:color .2s,padding .25s,border-color .2s}
+.plist button:hover{color:var(--ink)}
+.plist button[aria-selected=true]{color:var(--ink);border-color:var(--red);padding-left:28px}
+.stage{background:var(--ink);color:#fff;border-radius:10px;overflow:hidden;display:grid;grid-template-columns:1.1fr .9fr}
+.stage-img{position:relative;min-height:380px;overflow:hidden;background:#2a2b2e}
+.stage-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .4s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.stage-img img.swap{opacity:0;transform:scale(1.06)}
+.stage-body{padding:34px;display:flex;flex-direction:column;gap:14px}
+.stage-body .type{color:var(--steel);font-size:.85rem}
+.stage-body h3{font-size:4rem;font-weight:900}
+.stage-body p{color:#cfcfcf;font-size:.95rem}
+.stage-body .btn{margin-top:auto;align-self:flex-start}
+.prof{grid-column:1/-1;background:#16171a;padding:26px 34px 14px;border-top:1px solid rgba(255,255,255,.08)}
+.prof svg{width:100%;height:120px;display:block;overflow:visible}
+.prof small{color:#8d8d8d;font-size:.78rem}
+@media(max-width:900px){.show{grid-template-columns:1fr}.plist{position:static;display:flex;overflow-x:auto;border:0;gap:4px;padding-bottom:6px}.plist button{border:0;border-bottom:2px solid transparent;margin:0;width:auto;white-space:nowrap;padding:8px 14px}.plist button[aria-selected=true]{padding-left:14px;border-bottom-color:var(--red)}.stage{grid-template-columns:1fr}.stage-img{min-height:240px}}
+
+/* selector */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.tab{padding:11px 20px;border-radius:999px;border:1px solid #4a4a4a;background:transparent;color:#e6e6e6;font:500 .9rem var(--b);cursor:pointer;transition:all .2s}
+.tab:hover{border-color:var(--steel)}
+.tab.active{background:var(--red);border-color:var(--red);color:#fff;font-weight:600}
+.result{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.rc{background:var(--ink2);border:1px solid #3a3b3e;border-radius:10px;padding:28px;animation:fade .5s both}
+.rc .tag{font-size:.82rem;color:var(--hot);margin-bottom:8px}
+.rc.alt .tag{color:var(--steel)}
+.rc h4{font-size:2.6rem;font-weight:800;margin-bottom:8px}
+.rc p{color:#c9c9c9;font-size:.92rem;margin-bottom:18px}
+.custom{grid-column:1/-1;background:var(--ink2);border-radius:10px;padding:26px}
+.custom label{display:block;font-weight:600;margin-bottom:10px}
+.custom textarea{width:100%;min-height:120px;padding:13px 15px;border:1px solid #5b5b5b;border-radius:8px;background:#232427;color:#fff;font:inherit;resize:vertical}
+.custom .btn{margin-top:14px}
+@media(max-width:700px){.result{grid-template-columns:1fr}}
+
+/* cotizador */
+.quote{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.quote h2{font-size:clamp(2.6rem,5vw,4.2rem);font-weight:800;text-transform:uppercase;margin-bottom:26px}
+.qsteps{list-style:none;counter-reset:q}
+.qsteps li{counter-increment:q;display:flex;gap:16px;align-items:center;padding:16px 0;border-top:1px solid var(--line)}
+.qsteps li::before{content:counter(q);font:800 2rem var(--d);color:var(--red);width:30px}
+.qform{background:var(--bone);border-radius:12px;padding:32px;display:flex;flex-direction:column;gap:14px}
+.field label{font-size:.82rem;font-weight:600;margin-bottom:6px;display:block}
+.field select,.field input[type=text],.field input[type=number]{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:8px;font:.92rem var(--b);background:#fff}
+.field select:focus,.field input:focus{outline:2px solid var(--red);outline-offset:1px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.checks{display:flex;gap:16px;flex-wrap:wrap;font-size:.88rem}
+.checks label{display:flex;align-items:center;gap:7px;font-weight:400}
+.qform .btn{margin-top:4px}
+.note{font-size:.78rem;color:var(--gray)}
+@media(max-width:800px){.quote{grid-template-columns:1fr}}
+
+/* logistica */
+.ship{display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative}
+.ship .rail{position:absolute;top:31px;left:8%;right:8%;height:2px;background:var(--line)}
+.ship .rail i{display:block;height:100%;background:var(--red);width:0;transition:width 1.6s cubic-bezier(.2,.7,.2,1)}
+.ship.in .rail i{width:100%}
+.stp{position:relative;text-align:center;padding:0 24px}
+.stp .n{width:62px;height:62px;margin:0 auto 20px;border-radius:50%;background:#fff;border:2px solid var(--red);display:grid;place-items:center;font:800 1.5rem var(--d);color:var(--red);position:relative;z-index:1}
+.stp h4{font-size:1.9rem;font-weight:800;margin-bottom:6px}
+.stp p{color:var(--gray);font-size:.9rem;max-width:30ch;margin:0 auto}
+.cover{margin-top:34px;padding:16px 20px;background:var(--bone);border-radius:8px;text-align:center;font-weight:600;font-size:.9rem}
+@media(max-width:800px){.ship{grid-template-columns:1fr;gap:26px}.ship .rail{display:none}.stp{display:grid;grid-template-columns:62px 1fr;gap:0 18px;text-align:left;padding:0}.stp .n{grid-row:1/3;margin:0}.stp p{margin:0;max-width:none}}
+
+/* proyectos */
+.filters{display:flex;gap:10px;margin-bottom:26px;flex-wrap:wrap}
+.fb{padding:9px 18px;border-radius:999px;border:1px solid #4a4a4a;background:transparent;color:#ddd;font:500 .88rem var(--b);cursor:pointer;transition:all .2s}
+.fb.active{background:#fff;color:var(--ink);border-color:#fff}
+.pg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pc{position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:8px;background:var(--ink2);transition:opacity .35s,transform .35s}
+.pc img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .5s;filter:grayscale(.85) contrast(1.05)}
+.pc:hover img{transform:scale(1.08);filter:none}
+.pc div{position:absolute;left:0;right:0;bottom:0;padding:60px 18px 18px;background:linear-gradient(transparent,rgba(0,0,0,.85))}
+.pc h4{font-size:1.7rem;font-weight:800}
+.pc p{font-size:.82rem;color:#cfcfcf}
+.pc.hide{display:none}
+@media(max-width:900px){.pg{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.pg{grid-template-columns:1fr}.pc{aspect-ratio:4/3}}
+
+/* why */
+.why{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.why h2{font-size:clamp(2.6rem,5vw,4.2rem);font-weight:800;text-transform:uppercase;margin-bottom:14px}
+.wl{list-style:none}
+.wl li{display:grid;grid-template-columns:1fr 1.2fr;gap:20px;padding:26px 0;border-top:1px solid var(--line);transition:padding .3s,background .3s}
+.wl li:last-child{border-bottom:1px solid var(--line)}
+.wl li:hover{padding-left:16px;background:linear-gradient(90deg,var(--bone),transparent)}
+.wl h4{font-size:1.9rem;font-weight:800}
+.wl p{color:var(--gray);font-size:.92rem}
+@media(max-width:800px){.why{grid-template-columns:1fr;gap:28px}.wl li{grid-template-columns:1fr;gap:6px}}
+
+/* cobertura */
+.loc{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:stretch}
+.loc-d{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:16px}
+.loc-d h3{font-size:2.4rem;font-weight:800}
+.loc-d address{font-style:normal;color:var(--gray)}
+.loc-m{border-radius:10px;overflow:hidden;min-height:340px}
+.loc-m img{width:100%;height:100%;min-height:340px;object-fit:cover}
+@media(max-width:800px){.loc{grid-template-columns:1fr}}
+
+/* faq */
+.fi{border-bottom:1px solid var(--line)}
+.fq{width:100%;text-align:left;background:none;border:0;padding:22px 4px;font:800 1.7rem var(--d);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;color:var(--ink)}
+.fq .p{color:var(--red);font-size:2rem;transition:transform .3s}
+.fi.open .p{transform:rotate(45deg)}
+.fa{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s}
+.fa>div{overflow:hidden}
+.fi.open .fa{grid-template-rows:1fr}
+.fa p{padding:0 4px 22px;color:var(--gray);max-width:70ch}
+
+/* cta final */
+.cta{position:relative;overflow:hidden;background:var(--red);color:#fff;text-align:center;padding:110px 0}
+.cta::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(0,0,0,.14) 0 34px,rgba(255,255,255,.08) 34px 68px)}
+.cta .wrap{position:relative}
+.cta h2{font-size:clamp(3rem,8vw,6.5rem);font-weight:900;text-transform:uppercase;max-width:14ch;margin:0 auto 30px}
+.cta .btn-primary{background:#fff;color:var(--red)}
+.cross{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin-top:28px;font-size:.9rem}
+.cross a{border-bottom:1px solid rgba(255,255,255,.5)}
+
+footer{background:#141517;color:var(--steel);padding:22px 0 calc(22px + env(safe-area-inset-bottom,0px));font-size:.85rem}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;align-items:center}
+.foot .brand img{filter:brightness(0) invert(1);height:56px}
+
+.float-wa{position:fixed;right:24px;bottom:calc(24px + env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.3);z-index:60;transition:transform .2s}
+.float-wa:hover{transform:scale(1.08)}
+.float-wa svg{width:28px;height:28px}
+@media(max-width:600px){section{padding:64px 0}.wrap{padding:0 20px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}.marcas-track{animation:none!important}.hero h1 .ln span{transform:none}}
+</style>
+<style id="ultra-css">/* ULTRA v2 */
+html{--e:cubic-bezier(.2,.8,.15,1)}
+.wrap{position:relative}
+.u-pre body{overflow:hidden}
+.u-pre .hero h1 .ln span,.u-pre .lead,.u-pre .hero-ctas,.u-pre .hero-badges,.u-pre .stack a{animation-play-state:paused}
+/* header compacto que se esconde al bajar */
+header{transition:transform .5s var(--e)}header.hid{transform:translateY(-101%)}
+@media(min-width:1000px){
+.nav-row{grid-template-columns:auto 1fr auto;grid-template-areas:"brand nav actions";padding-top:6px;padding-bottom:6px}
+.brand img{width:230px;height:46px}
+nav ul{gap:8px 22px;flex-wrap:nowrap}nav a{white-space:nowrap}}
+/* intro */
+.u-intro{position:fixed;inset:0;z-index:300;pointer-events:none;display:grid;place-items:center}
+.u-intro>i{position:absolute;top:0;bottom:0;width:12.6%;background:#111214;border-right:1px solid rgba(255,255,255,.06);transform-origin:top;transition:transform .95s var(--e)}
+.u-intro>i:nth-child(even){transform-origin:bottom}
+.u-intro.go>i{transform:scaleY(0)}
+.u-ti{position:relative;text-align:center;color:#fff;transition:opacity .4s,transform .6s var(--e)}
+.u-ti b{display:block;font:900 clamp(2.4rem,9vw,6rem)/.9 var(--d);text-transform:uppercase}
+.u-ti span{display:block;margin-top:14px;font:800 1.2rem var(--d);color:var(--hot);letter-spacing:.2em}
+.u-intro.go .u-ti{opacity:0;transform:translateY(-24px)}
+.u-bar{position:fixed;top:0;left:0;right:0;height:3px;z-index:120;background:linear-gradient(90deg,var(--hot),#fff);transform:scaleX(0);transform-origin:0 50%;pointer-events:none}
+/* cursor con etiqueta */
+.u-dot,.u-ring{position:fixed;left:0;top:0;z-index:250;pointer-events:none;border-radius:50%;opacity:0;transition:opacity .3s,width .35s var(--e),height .35s var(--e),margin .35s var(--e),background .3s}
+.u-dot{width:6px;height:6px;margin:-3px;background:var(--hot)}
+.u-ring{width:36px;height:36px;margin:-18px;border:1.5px solid rgba(224,48,42,.85);mix-blend-mode:difference;display:grid;place-items:center;font:700 .72rem var(--b);color:#fff;letter-spacing:.06em;text-transform:uppercase}
+.u-ring.big{width:64px;height:64px;margin:-32px;background:rgba(224,48,42,.16)}
+.u-ring.lbl{width:84px;height:84px;margin:-42px;background:var(--hot);border-color:var(--hot);mix-blend-mode:normal}
+.u-on .u-dot,.u-on .u-ring{opacity:1}
+/* hero extra */
+.hero h1 .ln{will-change:transform}
+.u-hud{position:absolute;z-index:3;top:22px;right:max(28px,calc((100vw - 1200px)/2 + 28px));font:600 .68rem/1.6 ui-monospace,Menlo,monospace;letter-spacing:.22em;color:var(--steel);text-align:right;text-transform:uppercase}
+.u-hud::before{content:"";display:block;width:46px;height:2px;background:var(--hot);margin:0 0 8px auto}
+@media(max-width:900px){.u-hud{display:none}}
+/* números fantasma a la derecha */
+body{counter-reset:sn}
+.sec-head{counter-increment:sn}
+.sec-head::before{content:"0" counter(sn);position:absolute;right:20px;top:0;font:900 clamp(8rem,20vw,17rem)/.8 var(--d);color:transparent;-webkit-text-stroke:1px rgba(0,0,0,.12);pointer-events:none;transform:translateY(var(--py,0))}
+.dark .sec-head::before{-webkit-text-stroke-color:rgba(255,255,255,.14)}
+@media(max-width:700px){.sec-head::before{font-size:7rem;right:10px;top:-10px}}
+/* bordes de lámina entre secciones */
+#selector,#proyectos,.cta{position:relative;overflow:visible}
+#selector::before,#proyectos::before,.cta::after{content:"";position:absolute;left:0;right:0;top:-13px;height:14px;z-index:2;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='14' viewBox='0 0 48 14'%3E%3Cpath d='M0 14h10L16 0h16l6 14h10z' fill='%231d1e20'/%3E%3C/svg%3E") repeat-x;background-size:48px 14px;pointer-events:none}
+.cta::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='14' viewBox='0 0 48 14'%3E%3Cpath d='M0 14h10L16 0h16l6 14h10z' fill='%23AE1916'/%3E%3C/svg%3E")}
+.cta{overflow:hidden}.cta::after{top:0;transform:none;display:none}
+/* titulares */
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-right:.22em}
+.w>span{display:inline-block;transform:translateY(112%) rotate(4deg);transition:transform 1.05s var(--e) calc(var(--i)*70ms)}
+.in .w>span{transform:none}
+.u-rv{opacity:0;transform:translateY(46px)}
+.u-rv.u-in{opacity:1;transform:none;animation:uin 1s var(--e) var(--dl,0s) backwards}
+@keyframes uin{from{opacity:0;transform:translateY(46px) scale(.98)}}
+/* cinta con inercia */
+.u-rib{background:#111214;overflow:hidden;padding:2.4rem 0;border-block:1px solid rgba(255,255,255,.08)}
+.u-rib div{display:flex;width:max-content;will-change:transform;font:900 clamp(4.5rem,11vw,9.5rem)/1 var(--d);text-transform:uppercase;white-space:nowrap}
+.u-rib span{padding-right:.5em;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.38)}
+.u-rib span:nth-child(3n){color:var(--red);-webkit-text-stroke:0}
+/* catálogo */
+.plist button{counter-increment:pl;position:relative}
+.plist{counter-reset:pl}
+.plist button::before{content:counter(pl,decimal-leading-zero);font:600 .65rem var(--b);letter-spacing:.14em;color:var(--red);position:absolute;left:18px;top:6px;opacity:0;transition:opacity .25s}
+.plist button[aria-selected=true]::before{opacity:1;left:28px}
+.plist button[aria-selected=true]{padding-top:20px}
+.stage{box-shadow:0 40px 80px -30px rgba(0,0,0,.55)}
+.stage-body h3{font-size:clamp(3.4rem,6vw,5.6rem);letter-spacing:-.01em}
+.stage-img{perspective:900px}
+.stage-img::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.3),transparent 48%);mix-blend-mode:soft-light;pointer-events:none}
+.stage-img img{will-change:transform}
+#pLine{filter:drop-shadow(0 0 8px rgba(224,48,42,.7))}
+/* spotlight */
+.rc,.qform{position:relative;overflow:hidden}
+.rc>*,.qform>*{position:relative}
+.rc::before,.qform::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--sx,50%) var(--sy,50%),rgba(224,48,42,.18),transparent 60%);opacity:0;transition:opacity .4s;pointer-events:none}
+.rc:hover::before,.qform:hover::before{opacity:1}
+.rc h4{font-size:clamp(3rem,5vw,4.4rem)}
+.tab.active{box-shadow:0 8px 24px rgba(174,25,22,.5)}
+/* logística guiada por scroll */
+.u-live .ship.in .rail i{width:calc(var(--p,0)*100%);transition:none}
+.u-live .ship .rail i::after{content:"";position:absolute;right:-7px;top:-6px;width:14px;height:14px;border-radius:50%;background:var(--red);box-shadow:0 0 0 6px rgba(174,25,22,.18)}
+.ship .rail i{position:relative;overflow:visible}
+.stp .n{transition:background .4s,color .4s,transform .5s var(--e)}
+.stp.on .n{background:var(--red);color:#fff;transform:scale(1.12)}
+/* proyectos editorial */
+.pc{counter-increment:pj}
+.pg{counter-reset:pj}
+.pc::before{content:"0" counter(pj);position:absolute;top:14px;left:16px;z-index:2;font:900 1.4rem var(--d);color:#fff;mix-blend-mode:difference}
+.pc::after{content:"";position:absolute;inset:0;border-radius:8px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1);pointer-events:none;transition:box-shadow .4s}
+.pc:hover::after{box-shadow:inset 0 0 0 2px var(--hot)}
+.pc div{transform:translateY(14px);transition:transform .5s var(--e)}
+.pc:hover div{transform:none}
+@media(min-width:901px){
+.pg:not(.f){grid-template-columns:1.3fr 1fr 1fr;grid-auto-rows:minmax(250px,28vw)}
+.pg:not(.f) .pc{aspect-ratio:auto}
+.pg:not(.f) .pc img{position:absolute;inset:0}
+.pg:not(.f) .pc:nth-child(1){grid-row:span 2}
+.pg:not(.f) .pc:nth-child(4){grid-column:2/4}}
+/* why */
+.wl{counter-reset:w}
+.wl li{counter-increment:w;grid-template-columns:90px 1fr 1.2fr;align-items:center}
+.wl li::before{content:"0" counter(w);font:900 3.4rem/1 var(--d);color:transparent;-webkit-text-stroke:1px #aaa;transition:-webkit-text-stroke-color .3s,color .3s}
+.wl li:hover::before{color:var(--red);-webkit-text-stroke-color:var(--red)}
+@media(max-width:800px){.wl li{grid-template-columns:60px 1fr}.wl li p{grid-column:2}.wl li::before{grid-row:1/3}}
+/* cta */
+.cta{padding:150px 0}
+.cta h2{font-size:clamp(3.4rem,10vw,9rem);max-width:12ch}
+.cta::before{animation:ust 16s linear infinite}
+@keyframes ust{to{background-position:68px 0}}
+.cta .wrap::before{content:"";position:absolute;inset:-150px -100vw;background:radial-gradient(500px circle at var(--cx,50%) var(--cy,40%),rgba(255,255,255,.28),transparent 60%);pointer-events:none;mix-blend-mode:overlay}
+/* footer */
+.u-mark{font:900 10vw/.82 var(--d);text-transform:uppercase;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.14);margin-top:34px;overflow:hidden;user-select:none}
+.trust b{font-variant-numeric:tabular-nums}
+@media(prefers-reduced-motion:reduce){.u-intro,.u-dot,.u-ring{display:none}.u-rv{opacity:1;transform:none}.w>span{transform:none}.cta::before{animation:none}.pc div{transform:none}}
+</style>
+<style id="pp-css">/* FICHAS DE PRODUCTO */
+.sbtns{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap}.stage-body .sbtns .btn{margin-top:0}
+.stage-img{cursor:pointer}
+html.pp-lock body{overflow:hidden}
+#pp{position:fixed;inset:0;z-index:200;background:#fff;color:var(--ink);overflow-y:auto;overscroll-behavior:contain;transform:translateY(100%);visibility:hidden;transition:transform .6s var(--e),visibility 0s .6s}
+#pp.open{transform:none;visibility:visible;transition:transform .6s var(--e)}
+.pp-bar{position:sticky;top:0;z-index:5;background:var(--red);color:#fff;padding:calc(10px + env(safe-area-inset-top,0px)) 0 10px;border-bottom:1px solid #8E1512}
+.pp-bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.pp-bar button{font:600 .92rem var(--b);color:#fff;background:none;border:0;cursor:pointer;opacity:.9}
+.pp-bar button:hover{opacity:1;text-decoration:underline}
+.pp-bar .btn{background:#fff;color:var(--red);padding:10px 18px;box-shadow:none}
+.crumb{font-size:.82rem;color:var(--gray);padding:22px 0 0}
+.crumb button{background:none;border:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline}
+.pp-top{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;padding:24px 0 70px;align-items:start}
+.gal-main{aspect-ratio:1/1;max-height:560px;width:100%;background:var(--ink);border-radius:12px;overflow:hidden;position:relative;display:grid;place-items:center;color:var(--hot)}
+.gal-main img{width:100%;height:100%;object-fit:cover}
+.gal-main svg{width:88%;height:auto;filter:drop-shadow(0 0 10px rgba(224,48,42,.6))}
+.gal-main .tg{position:absolute;left:14px;top:14px;background:var(--red);color:#fff;font:700 .7rem var(--b);letter-spacing:.08em;padding:5px 10px;border-radius:4px;text-transform:uppercase}
+.gal-main .cap{position:absolute;left:16px;bottom:12px;font-size:.75rem;color:#aaa}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.thumbs button{aspect-ratio:16/10;border:2px solid transparent;border-radius:8px;overflow:hidden;background:var(--ink);cursor:pointer;font:600 .8rem var(--b);color:#fff;padding:0;position:relative}
+.thumbs button.on{border-color:var(--red)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.pp-info h1{font-size:clamp(3rem,6vw,5rem);font-weight:900;text-transform:uppercase;margin:6px 0 12px}
+.pp-info .lead2{color:var(--gray);margin-bottom:18px}
+.pprice{border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-bottom:18px;font-size:.9rem;color:var(--gray)}
+.pprice b{font:800 1.8rem var(--d);color:var(--ink);margin-right:6px}
+.og{margin-bottom:14px}.og>span{display:block;font-size:.82rem;font-weight:600;margin-bottom:6px}
+.og div{display:flex;gap:8px;flex-wrap:wrap}
+.opt{padding:9px 16px;border-radius:8px;border:1px solid var(--line);background:#fff;font:500 .88rem var(--b);cursor:pointer;transition:all .2s}
+.opt:hover{border-color:var(--ink)}
+.opt.on{background:var(--red);color:#fff;border-color:var(--red);font-weight:600}
+.qrow{display:flex;gap:14px;align-items:stretch;margin-bottom:14px;flex-wrap:wrap}
+.qty{display:flex;align-items:center;border:1px solid var(--line);border-radius:8px}
+.qty button{width:42px;height:44px;border:0;background:none;font-size:1.2rem;cursor:pointer}
+.qty b{min-width:38px;text-align:center}
+.cob{background:var(--bone);border-left:3px solid var(--red);border-radius:8px;padding:10px 16px;font-size:.78rem;flex:1;min-width:190px}
+.cob b{display:block;font:800 1.7rem var(--d)}
+.msgbox{background:var(--bone);border-radius:8px;padding:12px 16px;font-size:.84rem;margin-bottom:14px}
+.msgbox small{display:block;font:700 .66rem var(--b);letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:4px}
+.pp-info .btn{width:100%;margin-bottom:10px}
+.pp-sec{padding:64px 0;border-top:1px solid var(--line)}
+.pp-sec.bone{background:var(--bone)}.pp-sec.dk{background:var(--ink);color:#fff}
+.pp-sec.dk .eyebrow{color:var(--steel)}
+.pp-sec h2{font-size:clamp(2.2rem,4.5vw,3.6rem);font-weight:800;text-transform:uppercase;margin-bottom:26px}
+.specs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:22px}
+.specs div{background:var(--bone);border-radius:10px;padding:20px}
+.specs b{display:block;font:800 2.4rem var(--d)}.specs span{font-size:.82rem;color:var(--gray)}
+.srow{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.srow span{color:var(--gray)}.srow b{text-align:right}
+.uses{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.use{background:#fff;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.use img{width:100%;aspect-ratio:16/10;object-fit:cover}.use div{padding:18px}
+.use h4{font-size:1.6rem;font-weight:800;margin-bottom:4px}.use p{font-size:.88rem;color:var(--gray)}
+.acc{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.ac{background:var(--ink2);border:1px solid #3a3b3e;border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.ac i{font:900 2rem var(--d);color:var(--hot);font-style:normal}.ac h4{font-size:1.4rem}.ac p{font-size:.8rem;color:#bbb;flex:1}
+.ac button{margin-top:8px;padding:9px;border-radius:999px;border:1px solid var(--hot);background:none;color:#fff;font:600 .82rem var(--b);cursor:pointer;transition:background .2s}
+.ac button:hover{background:var(--red)}
+.cmp{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cc{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;text-align:left;cursor:pointer;font:inherit;color:var(--ink);transition:transform .25s,box-shadow .25s}
+.cc:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.12)}
+.cc svg{width:100%;height:44px;color:var(--red);margin-bottom:8px}.cc h4{font-size:1.6rem;font-weight:800}.cc p{font-size:.82rem;color:var(--gray)}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:30px 0 70px}
+.pcard{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;text-align:left;cursor:pointer;font:inherit;color:var(--ink);padding:0;transition:transform .3s,box-shadow .3s}
+.pcard:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,.14)}
+.pcard img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--ink2)}
+.pcard div{padding:18px}.pcard small{color:var(--red);font-weight:600}.pcard h4{font-size:2rem;font-weight:800}.pcard p{font-size:.86rem;color:var(--gray)}
+.pgh{padding:34px 0 0}.pgh h1{font-size:clamp(2.8rem,6vw,5rem);font-weight:900;text-transform:uppercase}
+@media(max-width:900px){.pp-top{grid-template-columns:1fr}.specs,.cmp{grid-template-columns:1fr 1fr}.acc{grid-template-columns:1fr 1fr}.uses,.pgrid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav-row">
+    <a href="#top" class="brand" aria-label="Láminas Especializadas - inicio"><img src="images/logo/logo.webp" alt="Láminas Especializadas"></a>
+    <nav aria-label="Principal"><ul>
+      <li><a href="#catalogo">Catálogo</a></li>
+      <li><a href="#productos">Productos</a></li>
+      <li><a href="#selector">¿Qué lámina necesito?</a></li>
+      <li><a href="#logistica">Entregas</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#cobertura">Cobertura</a></li>
+    </ul></nav>
+    <div class="header-right">
+      <a class="phone-link" href="tel:3310203117">33 1020 3117</a>
+      <a class="btn btn-primary" data-wa="Hola, quiero cotizar láminas para mi proyecto." href="#" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5C8.3 21.5 10.1 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-2.8.9.9-2.7-.2-.3C4.4 15.1 4 13.6 4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8z"/></svg>Cotizar por WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero dark" id="top">
+  <canvas id="ribs" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Láminas Especializadas, Guadalajara</p>
+      <h1><span class="ln"><span>Perfiles</span></span><span class="ln"><span>que sostienen</span></span><span class="ln"><span>tu techo</span></span></h1>
+      <p class="lead">Láminas acanaladas y acanalados especiales para techos industriales, comerciales y residenciales. R-101, KR-18, Losacero y Galvateja, con asesoría para cotizar el material adecuado.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" data-wa="Hola, quiero cotizar láminas para mi proyecto." href="#" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5C8.3 21.5 10.1 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-2.8.9.9-2.7-.2-.3C4.4 15.1 4 13.6 4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8z"/></svg>Cotizar por WhatsApp</a>
+        <a class="btn btn-ghost" href="#catalogo">Ver catálogo</a>
+      </div>
+      <ul class="hero-badges">
+        <li>Perfiles para proyectos residenciales e industriales</li>
+        <li>Consulta opciones de entrega en México</li>
+        <li>Asesoría y cotización por WhatsApp</li>
+      </ul>
+    </div>
+    <div class="stack" id="stack" aria-label="Productos destacados">
+      <a class="s1" data-z="26" href="#catalogo" aria-label="Ver catálogo de láminas acanaladas"><img src="images/1era%20seccion/Lamina-acanalada-gdl.webp" alt="Lámina acanalada para techos" decoding="async" fetchpriority="high"></a>
+      <a class="s2" data-z="48" href="#catalogo" aria-label="Ver perfiles de lámina galvanizada"><img src="images/1era%20seccion/Lamina-galvanizada-guadalajara.webp" alt="Perfil de lámina galvanizada" decoding="async"></a>
+      <a class="s3" data-z="70" href="#catalogo" aria-label="Ver proyectos de techos de lámina"><img src="images/1era%20seccion/techo-de-lamina-galvanizada.webp" alt="Techo de lámina galvanizada" decoding="async"></a>
+    </div>
+  </div>
+  <div class="trust">
+    <div><b>+15 años</b><span>de experiencia</span></div>
+    <div><b>México</b><span>consulta cobertura de envío</span></div>
+    <div><b>10 perfiles</b><span>en el catálogo disponible</span></div>
+    <div><b>Asesoría</b><span>para elegir tu lámina</span></div>
+  </div>
+</section>
+
+<section class="marcas" style="padding:1.4rem 0" aria-label="Marcas proveedoras">
+  <div class="marcas-track">
+    <div class="marcas-set">
+      <img src="images/2da%20seccion/Logo_proveedor_isocindu.webp" alt="Isocindu"><img src="images/2da%20seccion/Logo_Proveedor_Kingspan.webp" alt="Kingspan"><img src="images/2da%20seccion/Logo_proveedor_owens.webp" alt="Owens"><img src="images/2da%20seccion/Logo_proveedor_stabilit.webp" alt="Stabilit"><img src="images/2da%20seccion/Logo_proveedor_Ternium.webp" alt="Ternium"><img src="images/2da%20seccion/Logo_proveedores_termofoam.webp" alt="Termofoam">
+    </div>
+    <div class="marcas-set" aria-hidden="true">
+      <img src="images/2da%20seccion/Logo_proveedor_isocindu.webp" alt=""><img src="images/2da%20seccion/Logo_Proveedor_Kingspan.webp" alt=""><img src="images/2da%20seccion/Logo_proveedor_owens.webp" alt=""><img src="images/2da%20seccion/Logo_proveedor_stabilit.webp" alt=""><img src="images/2da%20seccion/Logo_proveedor_Ternium.webp" alt=""><img src="images/2da%20seccion/Logo_proveedores_termofoam.webp" alt="">
+    </div>
+  </div>
+</section>
+
+<section id="catalogo">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Catálogo por material</p><h2>Encuentra tu lámina</h2><p>Elige un perfil para ver su forma. Abre su ficha completa o cotiza directo por WhatsApp.</p><a class="btn btn-line" style="margin-top:18px" href="#productos">Ver todos los productos</a></div>
+    <div class="show">
+      <ul class="plist" id="plist" role="tablist" aria-label="Perfiles"></ul>
+      <div class="stage" id="stage" aria-live="polite">
+        <div class="stage-img"><img id="sImg" src="" alt=""></div>
+        <div class="stage-body"><span class="type" id="sType"></span><h3 id="sName"></h3><p id="sDesc"></p><p id="sSpec" style="font-size:.85rem;color:#9a9a9a"></p><div class="sbtns"><a class="btn btn-primary" id="sWa" href="#" target="_blank" rel="noopener">Cotizar esta lámina</a><a class="btn btn-ghost" id="sPage" href="#productos">Ver ficha completa</a></div></div>
+        <div class="prof"><svg viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8b8b8" stop-opacity=".35"/><stop offset="1" stop-color="#b8b8b8" stop-opacity="0"/></linearGradient></defs><path id="pFill" fill="url(#g)"/><path id="pLine" fill="none" stroke="#E0302A" stroke-width="4" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg><small>Ilustración del perfil, no a escala. Confirma medidas, calibres y largos al cotizar.</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="selector" class="dark">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Selector por proyecto</p><h2>¿Qué lámina necesito para mi proyecto?</h2><p>Elige lo que vas a construir y te recomendamos el material.</p></div>
+    <div class="tabs" id="tabs"></div>
+    <div class="result" id="selRes"></div>
+  </div>
+</section>
+
+<section id="cotizador">
+  <div class="wrap quote">
+    <div>
+      <p class="eyebrow">Cotizador rápido</p>
+      <h2>Cotiza en menos de un minuto</h2>
+      <ol class="qsteps"><li>Nos dices qué vas a construir</li><li>Revisamos perfil, medidas y cantidad</li><li>Te compartimos precio y opciones de envío</li></ol>
+    </div>
+    <form class="qform" id="quoteForm">
+      <div class="field"><label for="qProyecto">Tipo de proyecto</label><select id="qProyecto"><option>Casa habitación</option><option>Terraza o cochera</option><option>Bodega</option><option>Nave industrial</option><option>Comercio</option><option value="otro">Otro proyecto</option></select></div>
+      <div class="field" id="qOtroF" hidden><label for="qOtro">¿Qué proyecto quieres cotizar?</label><input type="text" id="qOtro" placeholder="Describe tu proyecto" maxlength="100"></div>
+      <div class="row2">
+        <div class="field"><label for="qMetros">Metros aprox. (m²)</label><input type="number" id="qMetros" placeholder="Ej. 18" min="1"></div>
+        <div class="field"><label for="qMun">Ciudad o estado</label><input type="text" id="qMun" placeholder="Guadalajara, Jalisco"></div>
+      </div>
+      <div class="field"><label>Necesito</label><div class="checks"><label><input type="checkbox" id="qMedidas">Tengo medidas</label><label><input type="checkbox" id="qEnvio">Quiero cotizar envío</label><label><input type="checkbox" id="qAses">Necesito asesoría</label></div></div>
+      <button type="submit" class="btn btn-primary"><svg class="wa" viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5C8.3 21.5 10.1 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-2.8.9.9-2.7-.2-.3C4.4 15.1 4 13.6 4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8z"/></svg>Enviar cotización por WhatsApp</button>
+      <p class="note">Comparte tus datos y te ayudamos a revisar opciones.</p>
+    </form>
+  </div>
+</section>
+
+<section id="logistica" style="background:#fff;padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Envíos</p><h2>Coordinamos la entrega de tu material</h2></div>
+    <div class="ship" id="ship" aria-label="Etapas de entrega">
+      <div class="rail"><i></i></div>
+      <div class="stp"><div class="n">1</div><h4>Cuéntanos tu proyecto</h4><p>Indica el perfil, las medidas y la cantidad que necesitas.</p></div>
+      <div class="stp"><div class="n">2</div><h4>Revisamos opciones</h4><p>Confirmamos disponibilidad y detalles del producto.</p></div>
+      <div class="stp"><div class="n">3</div><h4>Consulta el envío</h4><p>Cotizamos cobertura, costo y tiempo según tu ubicación.</p></div>
+    </div>
+    <p class="cover">Envíos en México. Cobertura y tiempos sujetos a confirmación.</p>
+  </div>
+</section>
+
+<section id="proyectos" class="dark">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Aplicaciones</p><h2>Lámina para proyectos industriales y comerciales</h2></div>
+    <div class="filters" id="filters">
+      <button class="fb active" data-cat="todos">Todos</button><button class="fb" data-cat="interiores">Interiores</button><button class="fb" data-cat="exteriores">Exteriores</button><button class="fb" data-cat="material">Material en obra</button>
+    </div>
+    <div class="pg" id="pg">
+      <div class="pc" data-cat="interiores"><img src="images/proyectos/proyecto1.webp" alt="Interior de nave industrial" loading="lazy" decoding="async"><div><h4>Interior de nave industrial</h4><p>Espacios industriales de gran formato</p></div></div>
+      <div class="pc" data-cat="interiores"><img src="images/proyectos/proyecto2.webp" alt="Cubierta metálica vista desde el interior" loading="lazy" decoding="async"><div><h4>Cubierta metálica</h4><p>Vista interior de una estructura techada</p></div></div>
+      <div class="pc" data-cat="exteriores"><img src="images/proyectos/proyecto3.webp" alt="Estructura de nave industrial" loading="lazy" decoding="async"><div><h4>Estructura industrial</h4><p>Aplicación exterior de cubierta metálica</p></div></div>
+      <div class="pc" data-cat="material"><img src="images/proyectos/proyecto4.webp" alt="Láminas almacenadas en obra" loading="lazy" decoding="async"><div><h4>Material en obra</h4><p>Láminas listas para su instalación</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap why">
+    <div><p class="eyebrow">Por qué comprar con nosotros</p><h2>Lo que nos distingue</h2><p style="color:var(--gray);max-width:34ch">Perfiles especializados y atención enfocada en las necesidades de tu cubierta.</p></div>
+    <ul class="wl">
+      <li><h4>Asesoría de perfil</h4><p>Revisamos contigo las opciones según el tipo de proyecto.</p></li>
+      <li><h4>Catálogo especializado</h4><p>Lámina acanalada, perfiles especiales, Losacero y Galvateja.</p></li>
+      <li><h4>Información clara</h4><p>Consulta calibres, largos y acabados disponibles al cotizar.</p></li>
+      <li><h4>Envíos por cotizar</h4><p>Revisamos cobertura y opciones de entrega para tu ubicación.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="cobertura" style="background:var(--bone)">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Cobertura y contacto</p><h2>Atención desde Guadalajara, con envíos en México</h2></div>
+    <div class="loc">
+      <div class="loc-d"><h3>Láminas Especializadas</h3><address>Atención y asesoría para proyectos residenciales, comerciales e industriales.<br>Consulta cobertura, costos y tiempos de envío según tu ubicación.</address><a class="btn btn-primary" href="https://wa.me/523310203117?text=Hola%2C%20quiero%20consultar%20cobertura%20y%20env%C3%ADo%20para%20mi%20proyecto." target="_blank" rel="noopener">Consultar cobertura</a></div>
+      <div class="loc-m"><img src="images/1era%20seccion/Lamina-galvanizada-guadalajara.webp" alt="Cubierta de lámina galvanizada" loading="lazy" decoding="async"></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap"><div class="sec-head"><p class="eyebrow">Preguntas frecuentes</p><h2>Lo que más nos preguntan</h2></div><div id="faqList"></div></div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>¿Listo para techar tu proyecto? Cotiza hoy.</h2>
+    <a class="btn btn-primary" data-wa="Hola, estoy listo para cotizar mi proyecto de techado." href="#" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+    <div class="cross"><a href="#catalogo">Explorar perfiles acanalados</a><a href="#productos">Ver todos los productos</a><a href="#cotizador">Cotizar mi proyecto</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top"><img src="images/logo/logo.webp" alt="Láminas Especializadas"></a>
+    <span>Láminas acanaladas y perfiles especiales · 33 1020 3117</span>
+    <span>© 2026 Láminas Especializadas</span>
+  </div>
+</footer>
+
+<a class="float-wa" data-wa="Hola, quiero cotizar láminas para mi proyecto." href="#" target="_blank" rel="noopener" aria-label="Cotizar por WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5C8.3 21.5 10.1 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-2.8.9.9-2.7-.2-.3C4.4 15.1 4 13.6 4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.5-.5-1-1.1-1.4-1.7-.1-.2 0-.4.1-.5l.4-.4c.1-.1.2-.3.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.7.7-1 1.5-1 2.4.1 1.1.6 2.2 1.4 3.2 1.5 2 3.3 3.4 5.6 4 .6.2 1.1.2 1.5.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.4-.3z"/></svg></a>
+
+<div id="pp" role="dialog" aria-modal="true" aria-label="Ficha de producto"></div>
+
+<script>
+const WA="523310203117",$=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const waLink=m=>"https://wa.me/"+WA+"?text="+encodeURIComponent(m);
+const setWa=(el,m)=>{el.href=waLink(m)};
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+$$('[data-wa]').forEach(a=>a.addEventListener('click',e=>setWa(e.currentTarget,a.dataset.wa)));
+
+/* ---- Hero: lámina viva que reacciona a la luz del cursor ---- */
+(function(){
+  const cv=$('#ribs'),cx=cv.getContext('2d'),hero=$('#top');
+  let W,H,dpr,lx=.75,ly=.3,tx=.75,ty=.3,idle=true,vis=true,t0=0;
+  function size(){dpr=Math.min(devicePixelRatio||1,2);W=hero.clientWidth;H=hero.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);draw(0)}
+  function draw(t){
+    cx.clearRect(0,0,W,H);
+    const pitch=Math.max(44,W/26),n=Math.ceil(W/pitch)+1,step=4;
+    if(idle){tx=.5+.45*Math.sin(t/3200);ty=.28+.1*Math.cos(t/2300)}
+    lx+=(tx-lx)*.06;ly+=(ty-ly)*.06;
+    const LX=lx*W,LY=ly*H;
+    for(let x=0;x<W;x+=step){
+      const ph=((x/pitch)%1),s=Math.cos(ph*Math.PI*2);          // pendiente del perfil
+      const h=.5-.5*Math.cos(ph*Math.PI*2);
+      const d=Math.abs(x-LX)/(W*.5),glow=Math.max(0,1-d*d*1.6);
+      const facing=(x<LX?1:-1)*s;                                  // cara que mira a la luz
+      let v=.16+h*.1+Math.max(0,facing)*.32*glow+glow*.1;
+      const g=cx.createLinearGradient(0,0,0,H);
+      const c=Math.round(255*Math.min(v,.85));
+      g.addColorStop(0,`rgb(${c},${c},${Math.round(c*1.02)})`);
+      g.addColorStop(Math.max(0,Math.min(1,ly)),`rgb(${Math.min(255,c+28)},${Math.min(255,c+24)},${Math.min(255,c+24)})`);
+      g.addColorStop(1,`rgb(${Math.round(c*.5)},${Math.round(c*.5)},${Math.round(c*.52)})`);
+      cx.fillStyle=g;cx.fillRect(x,0,step+1,H);
+    }
+    const rg=cx.createRadialGradient(LX,LY,0,LX,LY,W*.35);
+    rg.addColorStop(0,'rgba(224,48,42,.22)');rg.addColorStop(1,'rgba(224,48,42,0)');
+    cx.fillStyle=rg;cx.fillRect(0,0,W,H);
+  }
+  function loop(t){if(vis)draw(t);requestAnimationFrame(loop)}
+  size();addEventListener('resize',size);
+  if(!reduce){
+    hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();tx=(e.clientX-r.left)/r.width;ty=(e.clientY-r.top)/r.height;idle=false});
+    hero.addEventListener('pointerleave',()=>idle=true);
+    new IntersectionObserver(([e])=>vis=e.isIntersecting).observe(hero);
+    requestAnimationFrame(loop);
+  }
+  /* profundidad en las fotos */
+  const st=$('#stack');
+  if(!reduce&&matchMedia('(hover:hover)').matches){
+    hero.addEventListener('pointermove',e=>{
+      const r=hero.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;
+      st.querySelectorAll('a').forEach(a=>{const z=+a.dataset.z;a.style.transform=`translate3d(${-px*z}px,${-py*z}px,0) rotateY(${px*8}deg) rotateX(${-py*8}deg)`});
+    });
+  }
+})();
+
+/* ---- Catálogo: perfil que se transforma ---- */
+const P=[
+ {n:"Losacero 25",wa:"Losacero 25",img:"losacero25",alt:"Lámina Losacero 25",type:"Deck metálico",d:"Deck metálico para integrarse a sistemas de losa compuesta.",s:"Consulta calibres, largos y disponibilidad.",k:"trap",c:6,h:.55,a:[.2,.5,.7]},
+ {n:"R-91.5",wa:"Lámina R-91.5",img:"91.5",alt:"Lámina acanalada R-91.5",type:"Lámina acanalada",d:"Perfil acanalado para cubiertas y fachadas metálicas.",s:"Consulta calibres, largos y acabados.",k:"trap",c:5,h:.8,a:[.16,.5,.66]},
+ {n:"R-72",wa:"Lámina R-72",img:"R-72",alt:"Lámina acanalada R-72",type:"Lámina acanalada",d:"Lámina acanalada para cubiertas de proyectos comerciales e industriales.",s:"Consulta calibres, largos y acabados.",k:"trap",c:6,h:.7,a:[.18,.5,.68]},
+ {n:"R-101",wa:"Lámina R-101",img:"r101",alt:"Lámina acanalada R-101",type:"Lámina acanalada",d:"Perfil metálico para techos y cerramientos de uso comercial e industrial.",s:"Consulta calibres, largos y acabados.",k:"trap",c:4,h:1,a:[.14,.48,.62]},
+ {n:"R-90",wa:"Lámina R-90",img:"r90",alt:"Lámina acanalada R-90",type:"Lámina acanalada",d:"Solución acanalada para cubiertas metálicas en distintos proyectos.",s:"Consulta calibres, largos y acabados.",k:"trap",c:5,h:.85,a:[.15,.5,.65]},
+ {n:"R-45",wa:"Lámina R-45",img:"r45",alt:"Lámina acanalada R-45",type:"Lámina acanalada",d:"Perfil para techos y revestimientos en proyectos residenciales o comerciales.",s:"Consulta calibres, largos y acabados.",k:"trap",c:10,h:.42,a:[.2,.5,.7]},
+ {n:"R-66",wa:"Lámina R-66",img:"r66",alt:"Lámina acanalada R-66",type:"Lámina acanalada",d:"Lámina perfilada para cubiertas y soluciones metálicas.",s:"Consulta calibres, largos y acabados.",k:"trap",c:7,h:.6,a:[.2,.5,.7]},
+ {n:"Galvateja",wa:"Lámina Galvateja",img:"galvateja",alt:"Lámina Galvateja",type:"Perfil tipo teja",d:"Perfil metálico con apariencia de teja para techos residenciales.",s:"Consulta colores, calibres y largos disponibles.",k:"wave",c:8,h:.55},
+ {n:"KR-18",wa:"Sistema KR-18",img:"kr18",alt:"Sistema de cubierta KR-18",type:"Perfil especial",d:"Sistema de cubierta metálica para proyectos que requieren un perfil especial.",s:"Consulta especificaciones, calibres y largos.",k:"kr",c:7,h:.4},
+ {n:"RN-100/35",wa:"Lámina RN-100/35",img:"Rn-10035",alt:"Lámina acanalada RN-100/35",type:"Lámina acanalada",d:"Perfil acanalado para cubiertas metálicas industriales y comerciales.",s:"Consulta calibres, largos y acabados.",k:"trap",c:5,h:.6,a:[.18,.5,.68]}
+];
+const N=180,sm=t=>t*t*(3-2*t);
+function shape(p,t){
+  if(p.k==="wave")return .5-.5*Math.cos(t*Math.PI*2);
+  if(p.k==="kr"){return t<.09?sm(t/.09):t<.18?1-sm((t-.09)/.09):0}
+  const [a,b,c]=p.a;return t<a?sm(t/a):t<b?1:t<c?1-sm((t-b)/(c-b)):0;
+}
+const target=p=>Array.from({length:N+1},(_,i)=>{const x=i/N;return p.h*shape(p,(x*p.c)%1)});
+let cur=target(P[0]),goal=cur,raf=0;
+function paint(){
+  const pts=cur.map((v,i)=>[i/N*600,104-v*88]);
+  const d="M"+pts.map(p=>p[0].toFixed(1)+","+p[1].toFixed(1)).join("L");
+  $('#pLine').setAttribute('d',d);$('#pFill').setAttribute('d',d+"L600,120L0,120Z");
+}
+function morph(){
+  let moving=false;
+  cur=cur.map((v,i)=>{const dv=goal[i]-v;if(Math.abs(dv)>.002){moving=true;return v+dv*.14}return goal[i]});
+  paint();raf=moving?requestAnimationFrame(morph):0;
+}
+const plist=$('#plist'),sImg=$('#sImg');
+P.forEach((p,i)=>{
+  const li=document.createElement('li');li.setAttribute('role','presentation');
+  li.innerHTML=`<button role="tab" aria-selected="${i===0}">${p.n}</button>`;
+  li.firstChild.addEventListener('click',()=>pick(i));
+  li.firstChild.addEventListener('mouseenter',()=>matchMedia('(hover:hover)').matches&&pick(i));
+  plist.appendChild(li);
+});
+let sel=-1;
+function pick(i){
+  if(i===sel)return;sel=i;const p=P[i];
+  plist.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-selected',j===i));
+  sImg.classList.add('swap');
+  setTimeout(()=>{sImg.src=`images/productos/${p.img}.webp`;sImg.alt=p.alt;sImg.classList.remove('swap')},reduce?0:180);
+  $('#sType').textContent=p.type;$('#sName').textContent=p.n;$('#sDesc').textContent=p.d;$('#sSpec').textContent=p.s;
+  const w=$('#sWa');w.setAttribute('aria-label',`Cotizar ${p.wa} por WhatsApp`);
+  w.onclick=e=>setWa(e.currentTarget,`Hola, quiero cotizar: ${p.wa}. ¿Me pueden dar precio y disponibilidad?`);
+  goal=target(p);if(reduce){cur=goal;paint()}else if(!raf)raf=requestAnimationFrame(morph);
+}
+pick(0);
+
+/* ---- Selector por proyecto ---- */
+const PR={
+ "Casa habitación":{rec:"Galvateja",why:"Perfil metálico con apariencia de teja para cubiertas residenciales.",alt:"R-72",altWhy:"Opción de lámina acanalada; confirma medidas y acabados disponibles al cotizar."},
+ "Terraza o cochera":{rec:"R-72",why:"Perfil acanalado para una cubierta metálica residencial.",alt:"R-45",altWhy:"Alternativa de perfil acanalado. Consulta compatibilidad y medidas para tu estructura."},
+ "Bodega":{rec:"R-101",why:"Perfil metálico para cubiertas y cerramientos de uso comercial e industrial.",alt:"R-91.5",altWhy:"Otra opción acanalada; confirma claros, apoyos y medidas con asesoría."},
+ "Nave industrial":{rec:"KR-18",why:"Sistema de cubierta metálica de perfil especial para proyectos industriales.",alt:"Losacero 25",altWhy:"Deck metálico para sistemas de losa compuesta. Consulta especificaciones del proyecto."},
+ "Comercio":{rec:"RN-100/35",why:"Perfil acanalado para cubiertas de proyectos comerciales.",alt:"R-90",altWhy:"Alternativa metálica acanalada; consulta largos y disponibilidad."},
+ "Otro proyecto":{custom:true}
+};
+const tabs=$('#tabs'),res=$('#selRes');
+Object.keys(PR).forEach((n,i)=>{const b=document.createElement('button');b.className='tab'+(i?'':' active');b.textContent=n;b.addEventListener('click',()=>choose(n,b));tabs.appendChild(b)});
+function choose(n,b){
+  $$('.tab').forEach(t=>t.classList.remove('active'));b.classList.add('active');const p=PR[n];
+  if(p.custom){
+    res.innerHTML=`<form class="custom" id="cf"><label for="cm">Cuéntanos qué proyecto tienes y qué necesitas cotizar</label><textarea id="cm" maxlength="1200" placeholder="Ejemplo: necesito cubrir una nave y quiero cotizar perfiles y largos disponibles." required></textarea><button class="btn btn-primary" type="submit">Enviar mensaje por WhatsApp</button></form>`;
+    $('#cf').addEventListener('submit',e=>{e.preventDefault();const v=$('#cm').value.trim();if(v)window.open(waLink("Hola, quiero cotizar otro proyecto. "+v),'_blank','noopener,noreferrer')});return;
+  }
+  res.innerHTML=`<div class="rc"><div class="tag">Recomendada</div><h4>${p.rec}</h4><p>${p.why}</p><a class="btn btn-primary" id="r1" href="#" target="_blank" rel="noopener">Cotizar para mi proyecto</a></div>
+  <div class="rc alt"><div class="tag">Alternativa</div><h4>${p.alt}</h4><p>${p.altWhy}</p><a class="btn btn-ghost" id="r2" href="#" target="_blank" rel="noopener">Cotizar esta opción</a></div>`;
+  $('#r1').addEventListener('click',e=>setWa(e.currentTarget,`Hola, tengo un proyecto de ${n.toLowerCase()} y quiero cotizar ${p.rec}.`));
+  $('#r2').addEventListener('click',e=>setWa(e.currentTarget,`Hola, tengo un proyecto de ${n.toLowerCase()} y quiero cotizar ${p.alt} como alternativa.`));
+}
+choose("Casa habitación",tabs.children[0]);
+
+/* ---- Cotizador ---- */
+const ps=$('#qProyecto'),of=$('#qOtroF'),oi=$('#qOtro');
+ps.addEventListener('change',()=>{const o=ps.value==='otro';of.hidden=!o;oi.required=o;if(!o)oi.value=''});
+$('#quoteForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const pr=ps.value==='otro'?oi.value.trim():ps.value;
+  if(!pr){oi.setCustomValidity('Escribe qué proyecto quieres cotizar.');oi.reportValidity();return}
+  oi.setCustomValidity('');
+  const m=$('#qMetros').value,mu=$('#qMun').value,needs=[];
+  if($('#qMedidas').checked)needs.push("tengo medidas");
+  if($('#qEnvio').checked)needs.push("cotizar envío");
+  if($('#qAses').checked)needs.push("necesito asesoría");
+  let msg=`Hola, quiero cotizar mi proyecto:\n- Tipo de proyecto: ${pr}`;
+  if(m)msg+=`\n- Metros aprox.: ${m} m²`;
+  if(mu)msg+=`\n- Municipio: ${mu}`;
+  if(needs.length)msg+=`\n- Necesito: ${needs.join(', ')}`;
+  window.open(waLink(msg),'_blank','noopener');
+});
+
+/* ---- Línea de envíos que avanza al llegar ---- */
+new IntersectionObserver((en,o)=>en.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');o.unobserve(x.target)}}),{threshold:.4}).observe($('#ship'));
+
+/* ---- Filtro de proyectos ---- */
+$$('.fb').forEach(b=>b.addEventListener('click',()=>{
+  $$('.fb').forEach(x=>x.classList.remove('active'));b.classList.add('active');
+  const c=b.dataset.cat;$$('.pc').forEach(k=>k.classList.toggle('hide',c!=='todos'&&k.dataset.cat!==c));
+}));
+
+/* ---- FAQ ---- */
+[["¿Qué productos manejan?","El catálogo incluye Losacero 25, R-91.5, R-72, R-101, R-90, R-45, R-66, Galvateja, KR-18 y RN-100/35."],
+["¿Cómo solicito una cotización?","Elige un producto o completa el cotizador con el tipo de proyecto, medidas aproximadas y ubicación."],
+["¿Qué calibres y largos tienen?","Las opciones dependen del perfil. Comparte el producto que necesitas para confirmar medidas y disponibilidad."],
+["¿Realizan envíos?","El sitio de la marca anuncia entregas en México. Cobertura, costo y tiempo se confirman según el destino y el material."],
+["¿Qué perfil necesito para mi cubierta?","La elección depende del proyecto y su estructura. Comparte medidas y uso para revisar opciones con asesoría."],
+["¿Cuánto cuesta la lámina?","El precio se cotiza según producto, calibre, largo, cantidad y destino. Envíanos esos datos para revisarlo."]
+].forEach(([q,a])=>{
+  const d=document.createElement('div');d.className='fi';
+  d.innerHTML=`<button class="fq" aria-expanded="false"><span>${q}</span><span class="p" aria-hidden="true">+</span></button><div class="fa"><div><p>${a}</p></div></div>`;
+  const b=d.firstChild;b.addEventListener('click',()=>{b.setAttribute('aria-expanded',d.classList.toggle('open'))});
+  $('#faqList').appendChild(d);
+});
+</script>
+<script id="ultra-js">(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],H=document.documentElement;
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches,hover=matchMedia('(hover:hover) and (pointer:fine)').matches;
+const lerp=(a,b,t)=>a+(b-a)*t,clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+const bar=document.createElement('div');bar.className='u-bar';document.body.append(bar);
+function release(){H.classList.remove('u-pre')}
+let seen=0;try{seen=sessionStorage.getItem('u-intro')}catch(e){}
+if(reduce||seen){release()}else{
+  const el=document.createElement('div');el.className='u-intro';
+  el.innerHTML='<i></i>'.repeat(8)+'<div class="u-ti"><b>Láminas<br>Especializadas</b><span>0</span></div>';
+  [...el.querySelectorAll('i')].forEach((p,i)=>{p.style.left=i*12.5+'%';p.style.transitionDelay=(i%2?i*.05:(7-i)*.05)+'s'});
+  document.body.append(el);const n=el.querySelector('span'),t0=performance.now();
+  (function c(t){const k=Math.min(1,(t-t0)/900);n.textContent=Math.round(k*100);
+    if(k<1)requestAnimationFrame(c);else{el.classList.add('go');setTimeout(release,500);setTimeout(()=>el.remove(),1700)}})(t0);
+  try{sessionStorage.setItem('u-intro',1)}catch(e){}
+}
+if(reduce)return;
+H.classList.add('u-live');
+$$('.sec-head h2,.why h2,.quote h2,.cta h2').forEach(h=>{
+  h.setAttribute('aria-label',h.textContent.trim());
+  h.innerHTML=h.textContent.trim().split(/\s+/).map((w,i)=>`<span class="w" aria-hidden="true"><span style="--i:${i}">${w}</span></span>`).join('')});
+const rvSel='.sec-head>p,.qsteps li,.qform,.stp,.wl li,.pc,.loc>*,.fi,.trust div,.stage,.plist,.tabs,.filters,.cover';
+$$(rvSel).forEach(e=>{e.classList.add('u-rv');e.style.setProperty('--dl',([...e.parentNode.children].indexOf(e)%6*.09)+'s')});
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add(x.target.matches('h2')?'in':'u-in');io.unobserve(x.target)}}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+$$(rvSel+',.sec-head h2,.why h2,.quote h2,.cta h2').forEach(e=>io.observe(e));
+$$('.trust b').forEach(b=>{const m=b.textContent.match(/^(\+?)(\d+)(.*)$/);if(!m)return;
+  new IntersectionObserver(([x],o)=>{if(!x.isIntersecting)return;o.disconnect();const t0=performance.now();
+    (function f(t){const k=Math.min(1,(t-t0)/1300);b.textContent=m[1]+Math.round(m[2]*(1-Math.pow(1-k,3)))+m[3];if(k<1)requestAnimationFrame(f)})(t0)},{threshold:.6}).observe(b)});
+/* cinta */
+const rib=document.createElement('div');rib.className='u-rib';rib.setAttribute('aria-hidden','true');
+const row=['Losacero 25','R-91.5','R-72','R-101','R-90','R-45','R-66','Galvateja','KR-18','RN-100/35'].map(n=>`<span>${n} /</span>`).join('');
+rib.innerHTML=`<div>${row}${row}</div>`;$('#selector').before(rib);const rt=rib.firstChild;let rx=0;
+/* hud y marca de pie */
+const hero=$('#top'),hud=document.createElement('div');hud.className='u-hud';hud.innerHTML='GDL — Jalisco<br>20.66° N / 103.35° O';hero.append(hud);
+const mark=document.createElement('div');mark.className='u-mark';mark.setAttribute('aria-hidden','true');mark.textContent='Láminas Especializadas';$('footer .wrap').after(mark);
+const fit=()=>{mark.style.fontSize='100px';mark.style.display='inline-block';const w=mark.parentNode.clientWidth-56;mark.style.fontSize=Math.min(300,100*w/mark.scrollWidth)+'px';mark.style.display='block';mark.style.padding='0 28px'};
+fit();addEventListener('resize',fit);document.fonts&&document.fonts.ready.then(fit);
+/* bucle único */
+const header=$('header'),grid=$('.hero-grid'),cv=$('#ribs'),lines=$$('.hero h1 .ln'),ghosts=$$('.sec-head'),ship=$('#ship'),stps=$$('.stp'),pg=$('#pg');
+let sy=scrollY,ly=sy,hy=sy,rv=0,pxT=0,px=0;
+addEventListener('scroll',()=>sy=scrollY,{passive:true});
+if(hover)hero.addEventListener('pointermove',e=>pxT=e.clientX/innerWidth-.5);
+(function loop(){
+  const v=sy-ly;ly=sy;rv=lerp(rv,v,.12);
+  bar.style.transform=`scaleX(${sy/Math.max(1,H.scrollHeight-innerHeight)})`;
+  if(Math.abs(sy-hy)>6){header.classList.toggle('hid',sy>300&&sy>hy);hy=sy}
+  if(sy<innerHeight*1.3){const k=Math.min(1,sy/innerHeight);grid.style.transform=`translate3d(0,${sy*.18}px,0)`;grid.style.opacity=1-k*.9;cv.style.transform=`translate3d(0,${sy*.3}px,0) scale(${1+k*.06})`;
+    px=lerp(px,pxT,.07);lines.forEach((l,i)=>l.style.transform=`translateX(${px*[-34,26,-16][i]}px)`)}
+  const r=rib.getBoundingClientRect();
+  if(r.bottom>0&&r.top<innerHeight){rx-=1.2+Math.abs(rv)*.8;const w=rt.scrollWidth/2;if(-rx>=w)rx+=w;rt.style.transform=`translate3d(${rx}px,0,0) skewX(${clamp(-rv*.4,-14,14)}deg)`}
+  ghosts.forEach(n=>{const b=n.getBoundingClientRect();if(b.bottom>0&&b.top<innerHeight)n.style.setProperty('--py',((b.top-innerHeight/2)*.14).toFixed(1)+'px')});
+  const s=ship.getBoundingClientRect(),p=clamp((innerHeight*.7-s.top)/(s.height*.9),0,1);ship.style.setProperty('--p',p.toFixed(3));
+  stps.forEach((x,i)=>x.classList.toggle('on',p>=[.1,.5,.9][i]));
+  requestAnimationFrame(loop)})();
+$$('.fb').forEach(b=>b.addEventListener('click',()=>pg.classList.toggle('f',b.dataset.cat!=='todos')));
+/* spotlight del cta y tarjetas */
+const cta=$('.cta .wrap');
+document.addEventListener('pointermove',e=>{
+  const c=e.target.closest&&e.target.closest('.rc,.qform');if(c){const r=c.getBoundingClientRect();c.style.setProperty('--sx',e.clientX-r.left+'px');c.style.setProperty('--sy',e.clientY-r.top+'px')}
+  const r=cta.getBoundingClientRect();cta.style.setProperty('--cx',e.clientX-r.left+'px');cta.style.setProperty('--cy',e.clientY-r.top+'px')});
+if(!hover)return;
+const dot=document.createElement('div'),ring=document.createElement('div');dot.className='u-dot';ring.className='u-ring';document.body.append(dot,ring);
+let mx=0,my=0,rx2=0,ry2=0;
+addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;H.classList.add('u-on');dot.style.transform=`translate(${mx}px,${my}px)`});
+document.addEventListener('pointerleave',()=>H.classList.remove('u-on'));
+(function f(){rx2=lerp(rx2,mx,.18);ry2=lerp(ry2,my,.18);ring.style.transform=`translate(${rx2}px,${ry2}px)`;requestAnimationFrame(f)})();
+document.addEventListener('pointerover',e=>{const t=e.target.closest('.pc,.stack a'),b=e.target.closest('a,button,.tab,.fb');
+  ring.classList.toggle('lbl',!!t);ring.classList.toggle('big',!t&&!!b);ring.textContent=t?'Ver':''});
+$$('.btn,.float-wa').forEach(b=>{
+  b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`});
+  b.addEventListener('pointerleave',()=>b.style.transform='')});
+function tilt(el,tgt,max){
+  el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+    tgt.style.transform=`perspective(900px) rotateY(${(x-.5)*max}deg) rotateX(${(.5-y)*max}deg) scale(1.02)`;
+    el.style.setProperty('--mx',x*100+'%');el.style.setProperty('--my',y*100+'%')});
+  el.addEventListener('pointerleave',()=>tgt.style.transform='')}
+const si=$('.stage-img');if(si)tilt(si,si.firstElementChild,8);
+$$('.pc').forEach(p=>tilt(p,p,5));
+})();
+</script>
+<script id="pp-js">(()=>{
+const $=s=>document.querySelector(s),ov=$('#pp'),H=document.documentElement;
+const slug=n=>n.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const prod=id=>P.find(p=>slug(p.n)===id);
+/* Opciones por defecto (puedes sobrescribirlas por producto con rec / cal / lg) */
+const D={rec:["Zintro-Alum","Pintro"],cal:["24","26"],lg:["6.10","7.32","A la medida"]};
+/* ===== DATOS PROPIOS DE CADA PRODUCTO (edítalos aquí) =====
+   pe=peralte, an=ancho efectivo en metros (0 = consultar), tr=traslape, pd=pendiente mínima,
+   uso=["Título|Descripción"], dif=frase corta para la comparación */
+const X={
+"Losacero 25":{cat:"Deck metálico",desc:"Deck metálico que trabaja como cimbra y refuerzo en sistemas de losa compuesta. Se cotiza según calibre, largo y claro de apoyo de tu proyecto.",pe:"Consultar",an:0,tr:"Consultar",pd:"No aplica",uso:["Entrepisos|Losa compuesta en edificios y naves con mezzanine.","Azoteas ligeras|Losas sobre estructura metálica con menos cimbra.","Obra comercial|Niveles y plataformas adicionales en comercios."],dif:"Deck para losa, no para cubierta"},
+"R-91.5":{cat:"Acanalados",desc:"Perfil acanalado para cubiertas y fachadas metálicas. Una opción versátil cuando buscas buena cobertura por pieza en proyectos comerciales e industriales.",pe:"Consultar",an:.915,tr:"Consultar",pd:"Consultar",uso:["Fachadas|Revestimiento metálico para muros exteriores.","Bodegas|Cubierta resistente para almacenes y talleres.","Locales comerciales|Techos y cerramientos de uso comercial."],dif:"Cubierta y fachada de uso general"},
+"R-72":{cat:"Acanalados",desc:"Lámina acanalada para cubiertas de proyectos comerciales e industriales, con buen balance entre rigidez, cobertura y costo.",pe:"Consultar",an:.72,tr:"Consultar",pd:"Consultar",uso:["Comercios|Techos para locales y plazas comerciales.","Terrazas y cocheras|Cubiertas metálicas residenciales.","Talleres|Cubierta ligera para áreas de trabajo."],dif:"Opción equilibrada para cubiertas medianas"},
+"R-101":{cat:"Acanalados",desc:"Perfil metálico para techos y cerramientos de uso comercial e industrial. Una de las opciones más solicitadas para bodegas y naves.",pe:"Consultar",an:1.01,tr:"Consultar",pd:"Consultar",uso:["Bodegas|Techos y cerramientos de gran superficie.","Naves industriales|Cubierta para estructuras de mayor tamaño.","Cerramientos|Muros laterales y cierres metálicos."],dif:"Gran cobertura, uso industrial"},
+"R-90":{cat:"Acanalados",desc:"Perfil acanalado de gran peralte: libra grandes claros con menos apoyos y tiene alta capacidad de desagüe.",pe:"12 cm",an:.9,tr:"20 cm",pd:"6%",uso:["Naves industriales|Cubiertas de gran claro con menos estructura de apoyo.","Bodegas y talleres|Techo resistente con buen desagüe en temporada de lluvias.","Cobertizos y estacionamientos|Estructuras abiertas donde se busca rigidez y pocos apoyos."],dif:"Gran peralte, libra claros largos"},
+"R-45":{cat:"Acanalados",desc:"Perfil acanalado de menor peralte para techos y revestimientos en proyectos residenciales o comerciales con claros cortos.",pe:"Consultar",an:.45,tr:"Consultar",pd:"Consultar",uso:["Casas|Techos de cocheras, patios y anexos.","Revestimientos|Forro de muros y bardas metálicas.","Cobertizos|Estructuras pequeñas y ligeras."],dif:"Peralte bajo, claros cortos"},
+"R-66":{cat:"Acanalados",desc:"Lámina perfilada para cubiertas y soluciones metálicas en proyectos de tamaño medio, con buena relación entre cobertura y rigidez.",pe:"Consultar",an:.66,tr:"Consultar",pd:"Consultar",uso:["Cubiertas medianas|Techos de talleres y locales.","Ampliaciones|Techado rápido sobre estructura existente.","Cerramientos|Cierres laterales metálicos."],dif:"Medio peralte, uso mixto"},
+"Galvateja":{cat:"Perfil tipo teja",desc:"Perfil metálico con apariencia de teja para techos residenciales: la estética de una teja con la ligereza y practicidad de la lámina.",pe:"Consultar",an:0,tr:"Consultar",pd:"Consultar",rec:["Natural","Color (consultar)"],uso:["Casas habitación|Techos con acabado tipo teja.","Fraccionamientos|Cubiertas residenciales con buena estética.","Remodelaciones|Cambio de techo ligero y rápido."],dif:"Apariencia de teja para casa"},
+"KR-18":{cat:"Perfil especial",desc:"Sistema de cubierta metálica para proyectos que requieren un perfil especial. Consulta especificaciones y largos según tu estructura.",pe:"Consultar",an:0,tr:"Consultar",pd:"Consultar",uso:["Naves industriales|Cubierta de sistema para proyectos grandes.","Centros de distribución|Techos de gran superficie.","Proyectos especiales|Cuando el perfil estándar no es suficiente."],dif:"Sistema especial para proyectos industriales"},
+"RN-100/35":{cat:"Acanalados",desc:"Perfil acanalado para cubiertas metálicas industriales y comerciales, con buena capacidad de carga y cobertura.",pe:"Consultar",an:0,tr:"Consultar",pd:"Consultar",uso:["Comercios|Cubiertas de plazas y locales.","Industria|Techos de plantas y almacenes.","Ampliaciones|Techado de áreas nuevas."],dif:"Acanalado comercial e industrial"}
+};
+/* Fotos que ya tienes enlazadas; cada producto arranca en una distinta para que no se repitan */
+const IMG=["proyectos/proyecto1","proyectos/proyecto2","proyectos/proyecto3","proyectos/proyecto4","1era%20seccion/Lamina-acanalada-gdl","1era%20seccion/Lamina-galvanizada-guadalajara","1era%20seccion/techo-de-lamina-galvanizada"];
+const pick3=(i,k)=>IMG[(i*2+k)%IMG.length];
+const ACC=[["Pija autotaladrante","Fijación a estructura"],["Closures","Sellado de canales"],["Sikaflex","Sellador de traslapes"],["R Foil","Aislante bajo lámina"],["Acrylit R-101","Translúcido para luz natural"]];
+let S={};
+const line=(p,w,h,sw)=>{const t=target(p);return `<svg viewBox="0 0 ${w} ${h}" aria-hidden="true"><path d="M${t.map((v,i)=>(i/N*w).toFixed(1)+','+(h-sw-v*(h-sw*2)).toFixed(1)).join('L')}" fill="none" stroke="currentColor" stroke-width="${sw}" stroke-linejoin="round"/></svg>`};
+const bar=`<div class="pp-bar"><div class="wrap"><button data-close>← Volver al sitio</button><button data-go="">Todos los productos</button><a class="btn" data-msg="Hola, quiero cotizar láminas para mi proyecto." href="#">Cotizar por WhatsApp</a></div></div>`;
+const opts=(k,a)=>`<div class="og"><span>${{rec:'Recubrimiento',cal:'Calibre',lg:'Largo (m)'}[k]}</span><div>${a.map((v,i)=>`<button class="opt${i?'':' on'}" data-k="${k}" data-v="${v}">${k==='cal'?'Cal. '+v:v}</button>`).join('')}</div></div>`;
+function grid(){
+  ov.innerHTML=bar+`<div class="wrap"><div class="pgh"><p class="eyebrow">Catálogo completo</p><h1>Todos los productos</h1></div><div class="pgrid">${P.map(p=>`<button class="pcard" data-go="${slug(p.n)}"><img src="images/productos/${p.img}.webp" alt="${p.alt}" loading="lazy"><div><small>${p.type}</small><h4>${p.n}</h4><p>${p.d}</p></div></button>`).join('')}</div></div>`;
+}
+function view(p){
+  const x=X[p.n],i=P.indexOf(p),r=x.rec||D.rec,cals=x.cal||D.cal,lgs=x.lg||D.lg;
+  S={p,x,i,rec:r[0],cal:cals[0],lg:lgs[0],q:10,v:0};
+  const others=P.filter(o=>o!==p).slice(0,4);
+  const title=(p.n==='Galvateja'||p.n==='KR-18'||p.n==='Losacero 25')?p.n:'Lámina '+p.n;
+  ov.innerHTML=bar+`<div class="wrap"><div class="crumb"><button data-close>Inicio</button> / <button data-go="">Productos</button> / <b>${p.n}</b></div>
+  <div class="pp-top"><div><div class="gal-main" id="gm"></div><div class="thumbs"><button class="on" data-view="0">Perfil</button><button data-view="1"><img src="images/productos/${p.img}.webp" alt="${p.alt}"></button><button data-view="2"><img src="images/${pick3(i,0)}.webp" alt="Aplicación de ${p.n}"></button></div></div>
+  <div class="pp-info"><p class="eyebrow">${x.cat} · ${p.n}</p><h1>${title}</h1><p class="lead2">${x.desc}</p>
+  <div class="pprice"><b>Precio al cotizar</b> según calibre, largo, cantidad y destino</div>
+  ${opts('rec',r)}${opts('cal',cals)}${opts('lg',lgs)}
+  <div class="qrow"><div class="qty"><button data-q="-1" aria-label="Menos">−</button><b id="qn">10</b><button data-q="1" aria-label="Más">+</button></div><div class="cob"><span>Cobertura estimada</span><b id="cb">—</b></div></div>
+  <div class="msgbox"><small>Mensaje que se enviará</small><span id="mg"></span></div>
+  <a class="btn btn-primary" id="mainWa" href="#" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5C8.3 21.5 10.1 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-2.8.9.9-2.7-.2-.3C4.4 15.1 4 13.6 4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8z"/></svg>Cotizar este producto por WhatsApp</a>
+  <p class="note">Confirmamos existencias y tiempo de entrega al cotizar.</p></div></div></div>
+  <section class="pp-sec"><div class="wrap"><h2>Ficha técnica</h2><div class="specs"><div><b>${x.pe}</b><span>Peralte</span></div><div><b>${x.an?Math.round(x.an*1000)/10+' cm':'Consultar'}</b><span>Ancho efectivo</span></div><div><b>${x.tr}</b><span>Traslape transversal mínimo</span></div><div><b>${x.pd}</b><span>Pendiente mínima</span></div></div>
+  <div class="srow"><span>Recubrimiento</span><b>${r.join(', ')}</b></div><div class="srow"><span>Calibres</span><b>${cals.join(', ')}</b></div><div class="srow"><span>Largos estándar</span><b>6.10 m y 7.32 m, o a la medida</b></div><div class="srow"><span>Fabricación</span><b>Rolado y corte a la medida</b></div></div></section>
+  <section class="pp-sec bone"><div class="wrap"><h2>¿Para qué se usa?</h2><div class="uses">${x.uso.map((u,k)=>{const[t,d]=u.split('|');return `<div class="use"><img src="images/${pick3(i,k+1)}.webp" alt="${t}" loading="lazy"><div><h4>${t}</h4><p>${d}</p></div></div>`}).join('')}</div></div></section>
+  <section class="pp-sec dk"><div class="wrap"><p class="eyebrow">Completa tu instalación</p><h2>Lo que necesitas con tu ${p.n}</h2><div class="acc">${ACC.map(a=>`<div class="ac"><i>+</i><h4>${a[0]}</h4><p>${a[1]}</p><button data-msg="Hola, quiero cotizar ${a[0]} junto con ${p.wa}.">+ Cotizar</button></div>`).join('')}</div></div></section>
+  <section class="pp-sec"><div class="wrap"><h2>Compara con otros perfiles</h2><div class="cmp">${others.map(o=>`<button class="cc" data-go="${slug(o.n)}">${line(o,160,44,2.6)}<h4>${o.n}</h4><p>${X[o.n].dif}</p></button>`).join('')}</div></div></section>
+  <section class="pp-sec bone"><div class="wrap"><h2>Preguntas frecuentes</h2>
+  ${[["¿Puedo pedir un largo distinto?","Sí, consulta el largo exacto que necesita tu obra y te confirmamos disponibilidad y fabricación."],["¿Cómo calculo cuántas piezas necesito?","Usa la cobertura estimada como referencia o mándanos las medidas de tu techo; tu asesor considera traslapes y pendiente."],["¿Hacen entregas?","Consulta cobertura, costo y tiempos según tu ubicación y el material."]].map(f=>`<div class="fi"><button class="fq" data-fq aria-expanded="false"><span>${f[0]}</span><span class="p">+</span></button><div class="fa"><div><p>${f[1]}</p></div></div></div>`).join('')}</div></section></div>`;
+  gal();upd();
+}
+function gal(){const{p,x,i,v}=S,g=ov.querySelector('#gm');
+  g.innerHTML=v===0?`<span class="tg">Perfil técnico</span>${line(p,600,300,6)}<span class="cap">Ilustración del perfil, no a escala${x.an?' · Ancho efectivo '+Math.round(x.an*1000)/10+' cm':''}</span>`:`<img src="${v===1?`images/productos/${p.img}.webp`:`images/${pick3(i,0)}.webp`}" alt="${p.alt}">`;
+  ov.querySelectorAll('[data-view]').forEach(b=>b.classList.toggle('on',+b.dataset.view===v))}
+function upd(){const{p,x,rec,cal,lg,q}=S,L=parseFloat(lg);
+  S.msg=`Hola, quiero cotizar ${p.wa} · ${rec} · Cal. ${cal} · ${isNaN(L)?'largo a la medida':lg+' m'} · ${q} pzs. ¿Me confirman precio y entrega?`;
+  ov.querySelector('#qn').textContent=q;ov.querySelector('#mg').textContent='“'+S.msg+'”';
+  ov.querySelector('#cb').textContent=x.an&&L?'≈ '+(q*L*x.an).toFixed(1)+' m²':'Se calcula al cotizar';
+  ov.querySelector('#mainWa').href=waLink(S.msg)}
+ov.addEventListener('click',e=>{const t=e.target.closest('[data-close],[data-go],[data-k],[data-q],[data-view],[data-msg],[data-fq],#mainWa');if(!t)return;
+  if(t.matches('#mainWa'))return;
+  e.preventDefault();
+  if('close' in t.dataset)return location.hash='#catalogo';
+  if('go' in t.dataset)return location.hash=t.dataset.go?'#producto-'+t.dataset.go:'#productos';
+  if('msg' in t.dataset)return window.open(waLink(t.dataset.msg),'_blank','noopener');
+  if('fq' in t.dataset){const f=t.parentNode;t.setAttribute('aria-expanded',f.classList.toggle('open'));return}
+  if('view' in t.dataset){S.v=+t.dataset.view;return gal()}
+  if('q' in t.dataset){S.q=Math.max(1,S.q+ +t.dataset.q);return upd()}
+  if('k' in t.dataset){S[t.dataset.k]=t.dataset.v;t.parentNode.querySelectorAll('.opt').forEach(b=>b.classList.toggle('on',b===t));upd()}});
+function route(){const h=location.hash;let ok=false;
+  if(h==='#productos'){grid();ok=true}
+  else if(h.startsWith('#producto-')){const p=prod(h.slice(10));if(p){view(p);ok=true}}
+  ov.classList.toggle('open',ok);H.classList.toggle('pp-lock',ok);if(ok)ov.scrollTop=0}
+addEventListener('hashchange',route);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&ov.classList.contains('open'))location.hash='#catalogo'});
+/* accesos desde el catálogo visual */
+const go=e=>{e.preventDefault();location.hash='#producto-'+slug($('#sName').textContent)};
+$('#sPage').addEventListener('click',go);$('.stage-img').addEventListener('click',go);
+route();
+})();</script>
+</body>
+</html>
