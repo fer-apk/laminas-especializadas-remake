@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Explora el catálogo de láminas, paneles, aislantes y accesorios. Consulta productos y solicita una cotización por WhatsApp.">
+<meta name="theme-color" content="#AE1916">
+<title>Catálogo de productos | Láminas Especializadas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style id="cat-base-css">
+:root{--red:#AE1916;--hot:#E0302A;--ink:#1d1e20;--ink2:#2a2b2e;--steel:#b8b8b8;--bone:#f3f3f3;--gray:#777;--line:#ddd;--d:'Big Shoulders Display','Arial Narrow',sans-serif;--b:'Schibsted Grotesk',system-ui,sans-serif;--e:cubic-bezier(.2,.8,.15,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:var(--b);color:var(--ink);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased;min-height:100vh}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,100%);margin:0 auto;padding:0 28px}
+h1,h2,h3,h4,h5{font-family:var(--d);line-height:.98;letter-spacing:0}
+.eyebrow{color:var(--red);font-weight:600;font-size:.88rem;margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font:600 .92rem var(--b);padding:13px 20px;border-radius:999px;border:0;cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--red);color:#fff;box-shadow:0 8px 22px rgba(174,25,22,.2)}
+.btn-line{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+.btn-ghost:hover{background:#fff;color:var(--ink)}
+.wa{width:17px;height:17px;flex:none}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.site-head{position:sticky;top:0;z-index:20;background:rgba(174,25,22,.97);color:#fff;border-bottom:1px solid #8E1512;backdrop-filter:blur(10px)}
+.site-head .wrap{min-height:76px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.site-brand img{width:210px;height:46px;object-fit:cover;object-position:center}
+.site-links{display:flex;align-items:center;gap:22px;font-size:.9rem;font-weight:600}
+.site-links a:not(.btn):hover{text-decoration:underline;text-underline-offset:4px}
+.cat-home{min-height:calc(100vh - 76px);display:grid;place-items:center;text-align:center;padding:50px 20px;background:linear-gradient(135deg,#f3f3f3 0%,#fff 58%,#ededed 100%)}
+.cat-home>div{max-width:680px}.cat-home h1{font-size:clamp(3rem,8vw,6rem);text-transform:uppercase;margin-bottom:16px}.cat-home p{color:var(--gray);margin:0 auto 24px;max-width:58ch}
+.pp-bar{position:sticky;top:0;z-index:5;background:var(--red);color:#fff;padding:10px 0;border-bottom:1px solid #8E1512}
+.pp-bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.pp-bar a:not(.btn){font-size:.9rem;font-weight:600}
+.crumb{font-size:.82rem;color:var(--gray);padding:22px 0 0}
+.pp-top{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;padding:24px 0 70px;align-items:start}
+.gal-main{aspect-ratio:1/1;max-height:560px;width:100%;background:var(--ink);border-radius:8px;overflow:hidden;position:relative;display:grid;place-items:center;color:var(--hot)}
+.gal-main svg{width:88%;height:auto;filter:drop-shadow(0 0 10px rgba(224,48,42,.35))}
+.gal-main .tg{position:absolute;left:14px;top:14px;background:var(--red);color:#fff;font:700 .7rem var(--b);letter-spacing:.08em;padding:5px 10px;border-radius:4px;text-transform:uppercase}
+.pp-info h1{font-size:clamp(3rem,6vw,5rem);font-weight:900;text-transform:uppercase;margin:6px 0 12px}
+.pp-info .lead2{color:var(--gray);margin-bottom:18px}
+.pprice{border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin-bottom:18px;font-size:.9rem;color:var(--gray)}
+.pprice b{font:800 1.8rem var(--d);color:var(--ink);margin-right:6px}
+.note{font-size:.78rem;color:var(--gray);margin-top:10px}
+.pp-info>.btn{width:100%;margin-bottom:10px}
+.pp-sec{padding:64px 0;border-top:1px solid var(--line)}
+.pp-sec.bone{background:var(--bone)}.pp-sec.dk{background:var(--ink);color:#fff}
+.pp-sec h2{font-size:clamp(2.2rem,4.5vw,3.6rem);font-weight:800;text-transform:uppercase;margin-bottom:26px}
+.srow{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.srow span{color:var(--gray)}.srow b{text-align:right}
+.fi{border-bottom:1px solid var(--line)}
+.fq{width:100%;text-align:left;background:none;border:0;padding:22px 4px;font:800 1.7rem var(--d);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;color:var(--ink)}
+.fq .p{color:var(--red);font-size:2rem}
+.fa{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s}.fa>div{overflow:hidden}.fi.open .fa{grid-template-rows:1fr}.fa p{padding:0 4px 22px;color:var(--gray)}
+@media(max-width:800px){.wrap{padding:0 20px}.site-head .wrap{min-height:68px}.site-brand img{width:175px;height:40px}.site-links{gap:12px;font-size:.82rem}.site-links .btn{padding:10px 14px}.pp-top{grid-template-columns:1fr}.pp-sec{padding:48px 0}}
+@media(max-width:520px){.site-head .wrap{align-items:flex-start;flex-direction:column;padding-top:10px;padding-bottom:10px;gap:8px}.site-links{width:100%;justify-content:space-between;gap:8px}.site-links .btn{font-size:.78rem;padding:9px 11px}.pp-bar .wrap{gap:8px}.pp-bar .btn{padding:9px 12px;font-size:.8rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+</style>
+<style id="cat-css">
+#cat{position:fixed;inset:0;z-index:210;background:#fff;color:var(--ink);overflow-y:auto;overscroll-behavior:contain;transform:translateY(100%);visibility:hidden;transition:transform .6s var(--e),visibility 0s .6s;outline:0}
+#cat.open{transform:none;visibility:visible;transition:transform .6s var(--e)}
+html.cat-lock body{overflow:hidden}
+html.cat-lock #pp{visibility:hidden!important;transition:none!important} /* evita que la rejilla vieja de pp-js se asome debajo */
+#cat .crumb a{text-decoration:underline}
+.ch{background:var(--ink);color:#fff;padding:54px 0 46px}
+.ch .eyebrow{color:var(--steel)}
+.ch h1{font-size:clamp(3rem,7vw,5.6rem);font-weight:900;text-transform:uppercase;margin:6px 0 12px}
+.ch .sub{color:#cfcfcf;max-width:60ch;margin-bottom:24px}
+.sbox{display:flex;max-width:620px;background:#fff;border-radius:999px;overflow:hidden}
+.sbox input{flex:1;min-width:0;border:0;padding:15px 22px;font:1rem var(--b);outline:0;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips a{padding:8px 16px;border:1px solid #4a4a4a;border-radius:999px;font-size:.85rem;color:#ddd;transition:all .2s}
+.chips a:hover{background:#fff;color:var(--ink)}
+.fg{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:44px 0 10px}
+.fc{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.fc:hover{transform:translateY(-5px);box-shadow:0 20px 40px rgba(0,0,0,.13)}
+.fc img{aspect-ratio:16/10;width:100%;object-fit:cover;background:var(--ink2)}
+.fc>div{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.fc h3{font-size:1.9rem;font-weight:800}.fc p{font-size:.85rem;color:var(--gray);flex:1}
+.fc .btn{padding:11px 16px;font-size:.88rem}
+.fl{display:flex;gap:12px;flex-wrap:wrap;align-items:end;padding:26px 0;border-bottom:1px solid var(--line)}
+.fl label{font-size:.78rem;font-weight:600;display:block;margin-bottom:5px}
+.fl select{padding:11px 14px;border:1px solid var(--line);border-radius:8px;font:.9rem var(--b);background:#fff;min-width:170px;max-width:100%}
+.fl .cn{margin-left:auto;font-size:.85rem;color:var(--gray)}
+.fl .btn{padding:11px 18px;font-size:.85rem}
+.gf{font-size:clamp(2.4rem,4vw,3.4rem);font-weight:900;text-transform:uppercase;margin:46px 0 0}
+.gf a:hover{color:var(--red)}
+.gc{font-size:1.9rem;font-weight:800;margin:22px 0 12px;color:var(--red)}
+.gc a:hover{text-decoration:underline}
+.cg{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.cc2{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.cc2:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(0,0,0,.13)}
+.cc2-i{display:block;overflow:hidden;background:var(--ink2)}
+.cc2-i img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .7s var(--e)}
+.cc2:hover .cc2-i img{transform:scale(1.05)}
+.cc2-b{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cc2-b small{color:var(--red);font-weight:600;font-size:.76rem}
+.cc2-b h4{font-size:1.8rem;font-weight:800}
+.cc2-b p{font-size:.84rem;color:var(--gray);flex:1}
+.cc2-a{display:grid;gap:8px;margin-top:10px}
+.cc2-a .btn{padding:11px 14px;font-size:.86rem;width:100%}
+.empty{padding:60px 0;text-align:center;color:var(--gray)}
+.pgp{padding:30px 0 70px}
+.pgp h1{font-size:clamp(2.8rem,6vw,5rem);font-weight:900;text-transform:uppercase;margin:4px 0 10px}
+.pgp .lead2{color:var(--gray);max-width:70ch;margin-bottom:18px}
+.pgp .cg{margin-top:10px}
+.ph-note{position:absolute;left:14px;bottom:12px;font-size:.72rem;color:#bbb;background:rgba(0,0,0,.55);padding:3px 8px;border-radius:4px}
+.cat-ul{list-style:none;display:grid;gap:10px}
+.cat-ul li{padding-left:18px;position:relative}
+.cat-ul li::before{content:"";position:absolute;left:0;top:.7em;width:10px;height:2px;background:var(--red)}
+.pending{background:var(--bone);border-left:3px solid var(--red);border-radius:8px;padding:14px 18px;font-size:.9rem;color:var(--gray)}
+/* mega menú */
+header{overflow:visible}
+.mm{position:absolute;left:0;right:0;top:100%;background:#fff;color:var(--ink);border-top:3px solid var(--ink);box-shadow:0 30px 60px rgba(0,0,0,.28);display:none;max-height:calc(100vh - 90px);overflow:auto}
+.mm.open{display:block;animation:mmin .3s var(--e)}
+@keyframes mmin{from{opacity:0;transform:translateY(-8px)}}
+.mm-d{display:grid;grid-template-columns:240px 1fr 260px;max-width:1400px;margin:0 auto}
+.mm-f{background:var(--bone);padding:14px 0;display:flex;flex-direction:column}
+.mm-f button{text-align:left;background:none;border:0;padding:11px 24px;font:800 1.35rem var(--d);color:#666;cursor:pointer;border-left:3px solid transparent}
+.mm-f button.on,.mm-f button:hover{color:var(--ink);background:#fff;border-left-color:var(--red)}
+.mm-p{display:none;padding:22px 28px}.mm-p.on{display:block}
+.mm-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:22px}
+.mm-cols h5{font:800 1.3rem var(--d);margin-bottom:8px;color:var(--red)}
+.mm-cols h5 a:hover{text-decoration:underline}
+.mm-cols ul,.mm-m ul{list-style:none}
+.mm-cols li a{display:block;padding:4px 0;font-size:.86rem;color:#444}
+.mm-cols li a:hover{color:var(--red);text-decoration:underline}
+.mm-all{display:inline-block;margin-top:18px;font-weight:600;color:var(--red);border-bottom:2px solid var(--red)}
+.mm-promo{background:var(--ink);color:#fff;padding:22px;display:flex;flex-direction:column;gap:12px}
+.mm-promo img{border-radius:8px;aspect-ratio:4/3;object-fit:cover}
+.mm-promo p{font-size:.85rem;color:#cfcfcf}
+.mm-promo .btn{padding:12px 16px;font-size:.88rem}
+.mm-m{padding:8px 16px 18px}
+.mm-m details{border-bottom:1px solid var(--line)}
+.mm-m summary{cursor:pointer;padding:13px 4px;font:800 1.35rem var(--d);list-style:none;display:flex;justify-content:space-between}
+.mm-m summary::after{content:"+";color:var(--red)}
+.mm-m details[open]>summary::after{content:"−"}
+.mm-m details details{margin-left:12px;border-bottom:0}
+.mm-m details details summary{font:600 .95rem var(--b);padding:9px 4px}
+.mm-m li a{display:block;padding:7px 4px 7px 16px;font-size:.88rem;color:#444}
+.mm-m .mm-all{margin:10px 4px}
+@media(min-width:1000px){.mm-m{display:none}}
+@media(max-width:999px){.mm-d{display:none}}
+@media(max-width:1100px){.cg{grid-template-columns:repeat(3,1fr)}.fg{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:800px){.cg{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.cg,.fg{grid-template-columns:1fr}.fl select{min-width:100%}.fl>div{width:100%}.fl .cn{margin-left:0}}
+</style>
+ </head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="site-brand" href="index.html#top" aria-label="Láminas Especializadas, inicio"><img src="images/logo/logo.webp" alt="Láminas Especializadas"></a>
+    <nav class="site-links" aria-label="Navegación del catálogo"><a href="index.html#catalogo">Inicio</a><a href="#productos" aria-current="page">Catálogo</a><a class="btn btn-ghost" href="https://wa.me/523310203117?text=Hola%2C%20quiero%20cotizar%20productos%20para%20mi%20proyecto." target="_blank" rel="noopener">Cotizar</a></nav>
+  </div>
+</header>
+<main class="cat-home"><div><p class="eyebrow">Láminas Especializadas</p><h1>Catálogo de productos</h1><p>Encuentra láminas, paneles, aislantes y accesorios para tu proyecto.</p><a class="btn btn-primary" href="#productos">Explorar productos</a></div></main>
+<script id="cat-js">(()=>{
+/* ============ CONFIGURACIÓN (todo editable aquí) ============ */
+const WA_NUM=(typeof WA!=='undefined'&&WA)?WA:'';   // usa tu constante WA existente
+const IMG_DIR='images/catalogo/';                   // fotos nuevas: images/catalogo/<slug-producto>.webp  y  familia-<slug-familia>.webp
+const SITE='Láminas Especializadas';
+/* Productos que ya tienen foto en tu sitio (slug → archivo en images/productos/) */
+const EXIST={'r-101':'r101','r-72':'R-72','rn-100-35':'Rn-10035','r-90':'r90','losacero-25':'losacero25','kr-18':'kr18','r-66':'r66'};
+/* Datos técnicos CONFIRMADOS por slug. Vacío a propósito: los valores ambiguos
+   (espesor "25 mm", rollos "46 a 5 toneladas") quedan PENDIENTES DE VALIDACIÓN.
+   Formato: 'r-101':{acabado:['Zintro-Alum'],calibre:['24'],ancho:['1.01 m'],largo:['6.10 m'],canal:['Trapezoidal']}
+   Los filtros técnicos aparecen solos en cuanto haya datos. */
+const TECH={};
+const APPS={};   // aplicaciones y usos confirmados: 'slug':['texto',...]
+const MATS={};   // materiales y acabados confirmados: 'slug':['texto',...]
+const TK=[['acabado','Acabado'],['calibre','Calibre o espesor'],['ancho','Ancho'],['largo','Largo'],['canal','Tipo de canal']];
+/*DATA*/
+const RAW=`
+# Láminas Metálicas
+## Acanalados metálicos
+R-101|Cubierta y muro de naves industriales; alta resistencia estructural|4
+R-72|Cubierta de fijación expuesta|4
+RN-100/35|Mayor capacidad estructural y de desagüe; cubiertas y fachadas|4
+R-90|Gran peralte para librar claros grandes con menos apoyos|4
+Losacero 25|Losa compuesta para azotea o entrepiso|4
+Teja Metálica|Lámina metálica con apariencia de teja|4
+## Acanalados especiales
+KR-18|Perfil SSR rolado en obra, sin límite de longitud|6
+KR-24|Sistema SSR engargolado en obra con fijación oculta (clips)|6
+R-66|Perfil SSR para cubiertas|6
+Losacero 30|Losa compuesta para azotea o entrepiso|6
+RD-91.5|Muros y techos compuestos, entrepisos o fachada arquitectónica|6
+O-100|Perfil ondulado ideal para estructuras con curvatura|6
+## Lisos metálicos
+Lámina Lisa 4'|Hoja lisa; materia prima para fabricación y ductos|8
+Lámina Lisa 3'|Hoja lisa; materia prima para fabricación y ductos|8
+Rollos|Lámina embobinada en rollos de 3' y 4'|8
+Cintas|Lámina embobinada en cintas de 1.5' y 2'|8
+Bobinas|Lámina embobinada de 13.7 cm|8
+# Fibrocemento y Plásticas
+## Fibrocemento
+P7 Fibrocemento|Lámina ondulada de fibrocemento, fácil instalación|10
+Teja San Miguel|Teja de fibrocemento estilo tradicional|10
+Multiteja|Teja de fibrocemento de diseño moderno|10
+## Plásticas
+P7 Plástica|Polipropileno opaco, ligera y 100% libre de tóxicos|10
+P3 Plástica|Polipropileno con tecnología Solar Block (UV)|10
+Eco Rural|Polietileno 100% reciclado con apariencia de teja|10
+Plastiteja|Polietileno reciclado tipo teja; fachadas, cocheras, techados|12
+Plastiteja Praga|Teja plástica texturizada de polietileno|12
+## PVC
+UT-105|PVC tipo teja termoacústica y anticorrosiva|12
+UTR-105|PVC tipo teja termoacústica y anticorrosiva|12
+## Fibrobitumen
+T3D|Fibras naturales, resinas y bitumen; 100% impermeable|12
+Smart|Fibrobitumen ligero e impermeable|12
+# Translúcidos
+## Láminas translúcidas
+Cubrelit|Translúcida para patios, lavanderías y tragaluces|14
+Poliacryl|Translúcida de bajo costo para todo uso|14
+Acrylit|Resina 100% acrílica con fibra de vidrio; difusión de luz|14
+P7 Plástica Translúcida|Polipropileno de 6 ondas|14
+PVC Acanalada|PVC termoacústico, hasta 15 veces más térmico que galvanizado|14
+## Policarbonato
+Lámina de policarbonato|Resina de policarbonato con protección UV|14
+# Paneles Aislantes
+## Panel para techo / cubierta
+Galvatecho|Núcleo de poliuretano y dos caras de acero G-37|16
+Econotecho|Opción económica: cara exterior acero, interior vinil blanco|16
+Multytecho|Núcleo de poliuretano y dos caras de acero G-37|16
+Isocop 4|Doble revestimiento metálico, poliuretano o poliisocianurato; pendiente mín. 5%|16
+KingFoil|Panel para techo con foil de vinil blanco de alta reflectividad|17
+KingCrown|Sistema de cubierta de instalación rápida (también como pared)|17
+## Panel para muro / fachada
+Multymuro|Panel para muro con unión lateral hermética|16
+Isoparete Box|Panel sándwich de fijación oculta para muros industriales|16
+KingWall|Panel de pared de fijación oculta, 3 perfiles de diseño|17
+KS Shadowline|Muro de apariencia limpia y plana, estilo moderno|17
+# Aislantes Térmicos
+## Aislantes
+Colchoneta MBI|Rollo flexible de fibra de vidrio con barrera de vinil o polipropileno|19
+Foamular|Poliestireno extruido rígido (Owens Corning)|19
+Termofoam|Poliestireno extruido en placa|19
+AC Foam II|Poliisocianurato con alta resistencia al fuego|19
+R-Foil|Doble capa de burbuja con superficies reflectantes|19
+# Cempanel
+## Placas Cempanel
+Cempanel Estándar|Placa de cemento para fachadas, muros y plafones|23
+Adhepanel|Textura ranurada para recibir acabados pétreos o cerámicos|23
+Cempanel Cedar|Apariencia de madera, interior y exterior|23
+Cemplank|Tablones de cemento con textura de veta de madera|23
+Cempanel Biselado|Apariencia tipo concreto para fachadas|23
+Cempanel Pigmentado|Pigmentos naturales con hidrofugante, sin pintura|24
+Cempanel Rectificado|Superficie lijada para acabado pulido|24
+Cempanel Diseño a Medida|Corte con chorro de agua: celosías, logotipos, plafones|23
+Cemrock|Panel ligero de fibrocemento para recibir pintura y recubrimientos|24
+## Accesorios Cempanel
+Sellador Híbrido Cempanel|Sellado de juntas flexibles entre paneles|28
+Hidrofugante Colorcel|Sellado transparente a base de siliconas|28
+Colorcel Resanador|Relleno de agujeros y grietas en tableros|28
+Tornillería Cempanel|Pija punta de broca con tratamiento cerámico|28
+Cintas (Norton MST-400 y papel azul)|Cinta de espuma PVC para sellado y cinta de papel|28
+Perfiles metálicos|Galvanizado G-60 cal. 20 para exteriores|28
+# PVC Home
+## Pisos
+Piso SPC-32 acabado mármol|Piso de PVC retardante al fuego, instalación sencilla|26
+Piso SPC-32 acabado madera|Piso de PVC con acabado madera|26
+## Muros y plafones
+Placa PVC acabado mármol UPD-122|Placa decorativa de PVC acabado mármol|26
+Muro Plafón PVC UPD-40|Plafón / muro de PVC|27
+Muro Plafón PVC UPD-60|Plafón / muro de PVC|27
+## Lambrines
+Lambrín exterior peralte alto (WPC)|Lambrín para exterior con capa protectora de PVC|27
+Lambrín WPC acabado madera 22 cm|Lambrín con acabado madera|27
+Lambrín WPC acabado madera 17 cm|Muros y techos con acabado madera, sin mantenimiento|27
+# Accesorios
+## Fijación
+Pijas autotaladrantes|Punta de broca 14 galvanizada|21
+Pijas autorroscantes|Punta AB normal 14 galvanizada|21
+Pijas K-Lathe y Lap|Punta de broca 1/8 Phillips y tipo Lap 14 x 7/8 pulg.|
+Pijas y birlos para fibrocemento (Mexalit)|Para Multiteja, San Miguel y fibrocemento; incluyen arandela|21
+Arandelas|Arandela 14 x 15 mm galv/EPDM|21
+Clips|Para Galvatecho, Multytecho, Multymuro, KR-18 y SSR Plus|21
+## Molduras y cierres
+Molduras|Canalón, tapagoteros, botaguas, caballete, ángulo, canaleta para muro|21
+Closures (cierres)|Superior/inferior para R-101, Galvatecho, KR-18, Multytecho, SSR Plus, CM 900, RN 100-35|21
+Accesorios para policarbonato|Perfil H, perfil U, cinta de ventana, cinta de aluminio, silicón, botón|21
+Paso de gato|Calibre 16 y 18, juego de tornillos 3/8" x 1"|22
+## Selladores e impermeabilizantes
+Selladores|Sikaflex 1A, Duretan Pennsylvania, caucho butílico|22
+Impermeabilizantes|Impercool Fibrado 5 años (terracota y blanco) y sellador vinílico Sigma|22
+## Herramientas y seguridad
+Herramientas de corte|Tijeras de aviación y hojalatero, arco y seguetas|22
+Herramientas de instalación|Pinzas, calafateadoras, remachadoras, brocas y dados magnéticos|22
+Flexómetros|5 m, 5.5 m, 8 m y 30 m|22
+Equipo de seguridad|Chaleco, casco, cinta de precaución, lentes y guantes|22
+`;
+const slug=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const FAMS=[],ALL=[];let F,C;
+RAW.trim().split('\n').forEach(l=>{l=l.trim();if(!l)return;
+  if(l.startsWith('##')){C={n:l.slice(2).trim(),prods:[]};C.s=slug(C.n);C.f=F;F.cats.push(C)}
+  else if(l[0]==='#'){F={n:l.slice(1).trim(),cats:[]};F.s=slug(F.n);FAMS.push(F)}
+  else{const[n,t,pg]=l.split('|').map(x=>x.trim());const p={n,t,pg,f:F,c:C,ps:slug(n)};
+    p.path=`/${F.s}/${C.s}/${p.ps}/`;p.hash='#'+p.path.slice(0,-1);
+    p.img=EXIST[p.ps]?`images/productos/${EXIST[p.ps]}.webp`:`${IMG_DIR}${p.ps}.webp`;
+    C.prods.push(p);ALL.push(p)}});
+FAMS.forEach(f=>{f.hash='#/'+f.s;f.count=f.cats.reduce((a,c)=>a+c.prods.length,0);
+  f.desc=`${f.cats.map(c=>c.n).join(', ')}. ${f.count} productos.`;
+  f.img=f.s==='laminas-metalicas'?'images/1era%20seccion/Lamina-acanalada-gdl.webp':`${IMG_DIR}familia-${f.s}.webp`;
+  f.cats.forEach(c=>c.hash=`#/${f.s}/${c.s}`)});
+/* Validación automática (consola: __catCheck) */
+globalThis.__catCheck={familias:FAMS.length,categorias:FAMS.reduce((a,f)=>a+f.cats.length,0),productos:ALL.length,
+  urlsDuplicadas:ALL.length-new Set(ALL.map(p=>p.path)).size,ok:FAMS.length===8&&FAMS.reduce((a,f)=>a+f.cats.length,0)===21&&ALL.length===89&&new Set(ALL.map(p=>p.path)).size===89};
+/*END DATA*/
+if(typeof document==='undefined')return;
+const $=s=>document.querySelector(s),H=document.documentElement;
+const ICON='<svg class="wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5C8.3 21.5 10.1 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-2.8.9.9-2.7-.2-.3C4.4 15.1 4 13.6 4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8z"/></svg>';
+const wa=m=>'https://wa.me/'+WA_NUM+'?text='+encodeURIComponent(m);
+const msgP=p=>`Hola, me interesa recibir información y una cotización del producto: ${p.n}. ¿Me pueden proporcionar más información?`;
+const waBtn=(m,label,cls)=>`<a class="btn ${cls||'btn-primary'}" href="${wa(m)}" target="_blank" rel="noopener">${ICON}${label}</a>`;
+const ph=n=>'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><rect width="400" height="300" fill="#2a2b2e"/><path d="M0 200h40l16-50h32l16 50h40l16-50h32l16 50h40l16-50h32l16 50h40l16-50h32l16 50h8" fill="none" stroke="#E0302A" stroke-width="5" opacity=".7"/><text x="200" y="110" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="22" fill="#fff">${esc(n).slice(0,34)}</text><text x="200" y="250" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#999">Imagen provisional</text></svg>`);
+document.addEventListener('error',e=>{const i=e.target;if(i.tagName==='IMG'&&i.dataset.n&&!i.dataset.f){i.dataset.f=1;i.src=ph(i.dataset.n);i.dataset.ph=1}},true);
+const img=(src,n,extra='')=>`<img src="${src}" data-n="${esc(n)}" alt="${esc(n)}" loading="lazy" ${extra}>`;
+
+/* ---------- contenedor ---------- */
+const ov=document.createElement('div');ov.id='cat';ov.tabIndex=-1;ov.setAttribute('role','dialog');ov.setAttribute('aria-modal','true');ov.setAttribute('aria-label','Catálogo de productos');document.body.append(ov);
+const $o=s=>ov.querySelector(s);   // búsquedas SOLO dentro del catálogo (evita choques de id con el resto del sitio)
+const bar=`<div class="pp-bar"><div class="wrap"><a href="index.html#catalogo">← Volver al sitio</a><a href="#productos">Todos los productos</a>${WA_NUM?waBtn('Hola, quiero cotizar productos para mi proyecto.','Cotizar por WhatsApp'):''}</div></div>`;
+const crumb=a=>`<nav class="crumb" aria-label="Ruta de navegación">${a.map(([l,h])=>h?`<a href="${h}">${esc(l)}</a>`:`<b>${esc(l)}</b>`).join(' / ')}</nav>`;
+const card=p=>`<article class="cc2"><a class="cc2-i" href="${p.hash}" tabindex="-1" aria-hidden="true">${img(p.img,p.n)}</a><div class="cc2-b"><small>${esc(p.c.n)}</small><h4><a href="${p.hash}">${esc(p.n)}</a></h4><p>${esc(p.t)}</p><div class="cc2-a"><a class="btn btn-line" href="${p.hash}">Ver producto</a>${waBtn(msgP(p),'Cotizar por WhatsApp')}</div></div></article>`;
+const grid=ps=>`<div class="cg">${ps.map(card).join('')}</div>`;
+const famCard=f=>`<article class="fc"><a href="${f.hash}" tabindex="-1" aria-hidden="true">${img(f.img,f.n)}</a><div><h3>${esc(f.n)}</h3><p>${esc(f.desc)}</p><a class="btn btn-primary" href="${f.hash}">Ver productos</a></div></article>`;
+const catBlock=c=>`<h3 class="gc"><a href="${c.hash}">${esc(c.n)}</a></h3>${grid(c.prods)}`;
+
+/* ---------- todos los productos ---------- */
+let S={q:'',f:'',c:'',t:{}};
+const techVals=k=>[...new Set(ALL.flatMap(p=>(TECH[p.ps]||{})[k]||[]))];
+const match=p=>{if(S.f&&p.f.s!==S.f)return false;if(S.c&&p.c.s!==S.c)return false;
+  if(S.q){const h=norm(`${p.n} ${p.c.n} ${p.f.n}`);if(!norm(S.q).split(/\s+/).every(w=>h.includes(w)))return false}
+  for(const k in S.t)if(S.t[k]&&!((TECH[p.ps]||{})[k]||[]).includes(S.t[k]))return false;return true};
+function list(){const out=[];let n=0;
+  FAMS.forEach(f=>{const cs=f.cats.map(c=>({c,ps:c.prods.filter(match)})).filter(x=>x.ps.length);if(!cs.length)return;
+    out.push(`<h2 class="gf"><a href="${f.hash}">${esc(f.n)}</a></h2>`);
+    cs.forEach(x=>{n+=x.ps.length;out.push(`<h3 class="gc"><a href="${x.c.hash}">${esc(x.c.n)}</a></h3>${grid(x.ps)}`)})});
+  $o('#cat-list').innerHTML=out.join('')||'<p class="empty">No encontramos productos con esos criterios. Prueba con otro nombre o limpia los filtros.</p>';
+  $o('#cat-count').textContent=n+(n===1?' producto':' productos')}
+function ctl(){const fam=FAMS.find(f=>f.s===S.f),cats=fam?fam.cats:FAMS.flatMap(f=>f.cats);
+  const tech=TK.filter(([k])=>techVals(k).length).map(([k,l])=>`<div><label for="t-${k}">${l}</label><select id="t-${k}" data-t="${k}"><option value="">Todos</option>${techVals(k).map(v=>`<option${S.t[k]===v?' selected':''}>${esc(v)}</option>`).join('')}</select></div>`).join('');
+  $o('#cat-filters').innerHTML=`<div><label for="cat-ff">Familia</label><select id="cat-ff"><option value="">Todas</option>${FAMS.map(f=>`<option value="${f.s}"${S.f===f.s?' selected':''}>${esc(f.n)}</option>`).join('')}</select></div><div><label for="cat-fc">Categoría</label><select id="cat-fc"><option value="">Todas</option>${cats.map(c=>`<option value="${c.s}"${S.c===c.s?' selected':''}>${esc(c.n)}</option>`).join('')}</select></div>${tech}<button class="btn btn-line" id="cat-reset" type="button">Limpiar</button><span class="cn" id="cat-count" aria-live="polite"></span>`}
+function viewAll(){S={q:'',f:'',c:'',t:{}};
+  ov.innerHTML=bar+`<section class="ch"><div class="wrap"><p class="eyebrow">Catálogo completo</p><h1>Todos nuestros productos</h1><p class="sub">Láminas metálicas, fibrocemento y plásticas, translúcidos, paneles y aislantes, Cempanel, PVC Home y accesorios. Elige una familia o busca por nombre y cotiza por WhatsApp.</p><div class="sbox"><input id="cat-q" type="search" placeholder="Buscar producto por nombre…" aria-label="Buscar producto por nombre" autocomplete="off"></div><nav class="chips" aria-label="Familias">${FAMS.map(f=>`<a href="${f.hash}">${esc(f.n)}</a>`).join('')}</nav></div></section>
+  <div class="wrap"><div class="fg">${FAMS.map(famCard).join('')}</div><div class="fl" id="cat-filters"></div><div id="cat-list"></div><div style="height:70px"></div></div>`;ctl();list()}
+ov.addEventListener('input',e=>{if(e.target.id==='cat-q'){S.q=e.target.value.trim();list()}});
+ov.addEventListener('change',e=>{const t=e.target;
+  if(t.id==='cat-ff'){S.f=t.value;S.c='';ctl();list()}else if(t.id==='cat-fc'){S.c=t.value;list()}else if(t.dataset.t){S.t[t.dataset.t]=t.value;list()}});
+ov.addEventListener('click',e=>{if(e.target.id==='cat-reset'){S={q:'',f:'',c:'',t:{}};const q=$o('#cat-q');if(q)q.value='';ctl();list()}});
+
+/* ---------- familia / categoría / producto ---------- */
+const viewFam=f=>ov.innerHTML=bar+`<div class="wrap pgp">${crumb([['Inicio','#catalogo'],['Catálogo','#productos'],[f.n]])}<p class="eyebrow" style="margin-top:18px">Familia · ${f.count} productos</p><h1>${esc(f.n)}</h1><p class="lead2">${esc(f.desc)}</p><nav class="chips" style="margin:0 0 6px">${f.cats.map(c=>`<a href="${c.hash}" style="color:var(--ink);border-color:var(--line)">${esc(c.n)}</a>`).join('')}</nav>${f.cats.map(catBlock).join('')}<p style="margin-top:34px">${WA_NUM?waBtn(`Hola, me interesa recibir información y una cotización de la familia: ${f.n}.`,'Cotizar '+esc(f.n)):''}</p></div>`;
+const viewCat=c=>ov.innerHTML=bar+`<div class="wrap pgp">${crumb([['Inicio','#catalogo'],['Catálogo','#productos'],[c.f.n,c.f.hash],[c.n]])}<p class="eyebrow" style="margin-top:18px">${esc(c.f.n)}</p><h1>${esc(c.n)}</h1><p class="lead2">${c.prods.length} productos en esta categoría.</p>${grid(c.prods)}<p style="margin-top:30px"><a class="btn btn-line" href="${c.f.hash}">Ver todo ${esc(c.f.n)}</a></p></div>`;
+function viewProd(p){const rel=p.c.prods.filter(o=>o!==p),rl=(rel.length?rel:p.f.cats.flatMap(c=>c.prods).filter(o=>o!==p)).slice(0,4);
+  const tech=TECH[p.ps],rows=tech?TK.filter(([k])=>tech[k]).map(([k,l])=>`<div class="srow"><span>${l}</span><b>${esc(tech[k].join(', '))}</b></div>`).join(''):'';
+  const rich=EXIST[p.ps]?`<p style="margin-bottom:12px"><a class="btn btn-line" href="index.html#producto-${p.ps}">Ver ficha técnica interactiva</a></p>`:'';
+  ov.innerHTML=bar+`<div class="wrap">${crumb([['Inicio','#catalogo'],['Catálogo','#productos'],[p.f.n,p.f.hash],[p.c.n,p.c.hash],[p.n]])}
+  <div class="pp-top"><div><div class="gal-main" style="color:#fff">${img(p.img,p.n,'style="width:100%;height:100%;object-fit:cover" loading="eager"')}<span class="tg">${esc(p.c.n)}</span><span class="ph-note" id="cat-phn" hidden>Foto provisional · sustituir en ${IMG_DIR}${p.ps}.webp</span></div></div>
+  <div class="pp-info"><p class="eyebrow">${esc(p.f.n)} · ${esc(p.c.n)}</p><h1>${esc(p.n)}</h1><p class="lead2">${esc(p.t)}</p><div class="pprice"><b>Precio al cotizar</b> según medidas, cantidad y destino</div>${rich}${WA_NUM?waBtn(msgP(p),'Solicitar cotización por WhatsApp'):'<p class="note">Configura el número de WhatsApp (constante WA) para activar la cotización.</p>'}<p class="note">Confirmamos existencias y tiempo de entrega al cotizar.</p></div></div></div>
+  <section class="pp-sec"><div class="wrap"><h2>Características principales</h2><ul class="cat-ul"><li>${esc(p.t)}</li><li>Familia: ${esc(p.f.n)}</li><li>Categoría: ${esc(p.c.n)}</li></ul></div></section>
+  <section class="pp-sec bone"><div class="wrap"><h2>Especificaciones técnicas</h2>${rows||'<p class="pending">Las especificaciones técnicas de este producto están pendientes de validación. Solicítalas por WhatsApp y te compartimos la ficha confirmada.</p>'}${p.pg?`<div class="srow"><span>Referencia</span><b>Catálogo PDF, pág. ${esc(p.pg)}</b></div>`:''}</div></section>
+  ${APPS[p.ps]?`<section class="pp-sec"><div class="wrap"><h2>Aplicaciones y usos</h2><ul class="cat-ul">${APPS[p.ps].map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></section>`:''}
+  ${MATS[p.ps]?`<section class="pp-sec bone"><div class="wrap"><h2>Materiales y acabados</h2><ul class="cat-ul">${MATS[p.ps].map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></section>`:''}
+  <section class="pp-sec"><div class="wrap"><h2>Productos relacionados</h2>${grid(rl)}</div></section>`;
+  const i=$o('.gal-main img');const show=()=>{if(i.dataset.ph)$o('#cat-phn').hidden=false};i.addEventListener('error',()=>setTimeout(show),{once:true});setTimeout(show,300)}
+
+/* ---------- ruteo + SEO ---------- */
+const T0=document.title,M=document.querySelector('meta[name="description"]'),D0=M&&M.content;
+const seo=(t,d)=>{document.title=t?t+' | '+SITE:T0;if(M)M.content=d||D0};
+function route(){let h;try{h=decodeURIComponent(location.hash)}catch(e){h=location.hash}let ok=false;
+  if(h==='#productos'){viewAll();seo('Todos nuestros productos','Catálogo completo: láminas metálicas, fibrocemento, plásticas, translúcidos, paneles aislantes, aislantes térmicos, Cempanel, PVC Home y accesorios. Cotiza por WhatsApp.');ok=true}
+  else if(h.startsWith('#/')){const[a,b,c]=h.slice(2).replace(/\/$/,'').split('/'),f=FAMS.find(x=>x.s===a),ca=f&&f.cats.find(x=>x.s===b),p=ca&&ca.prods.find(x=>x.ps===c);
+    if(p){viewProd(p);seo(`${p.n} | ${p.c.n}`,`${p.n}: ${p.t}. Cotiza por WhatsApp con ${SITE}.`);ok=true}
+    else if(ca&&!c){viewCat(ca);seo(`${ca.n} | ${f.n}`,`${ca.n} de ${f.n}: ${ca.prods.map(x=>x.n).slice(0,6).join(', ')}. Cotiza por WhatsApp.`);ok=true}
+    else if(f&&!b){viewFam(f);seo(f.n,`${f.n}: ${f.cats.map(x=>x.n).join(', ')}. Cotiza por WhatsApp.`);ok=true}}
+  ov.classList.toggle('open',ok);H.classList.toggle('cat-lock',ok);if(ok){ov.scrollTop=0;ov.focus({preventScroll:true})}else seo('')}
+addEventListener('hashchange',route);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&ov.classList.contains('open'))location.href='index.html#catalogo'});
+if(!location.hash)location.hash='#productos';
+route();
+
+/* ---------- mega menú "Productos" ---------- */
+const hd=$('header'),tr=document.querySelector('nav a[href="#productos"]');
+if(hd&&tr){
+  const mm=document.createElement('div');mm.className='mm';mm.id='mm';
+  mm.innerHTML=`<div class="mm-d"><div class="mm-f">${FAMS.map((f,i)=>`<button type="button" data-f="${f.s}" class="${i?'':'on'}">${esc(f.n)}</button>`).join('')}</div><div>${FAMS.map((f,i)=>`<div class="mm-p${i?'':' on'}" data-f="${f.s}"><div class="mm-cols">${f.cats.map(c=>`<div><h5><a href="${c.hash}">${esc(c.n)}</a></h5><ul>${c.prods.map(p=>`<li><a href="${p.hash}" title="${esc(p.t)}">${esc(p.n)}</a></li>`).join('')}</ul></div>`).join('')}</div><a class="mm-all" href="${f.hash}">Ver todo ${esc(f.n)} →</a></div>`).join('')}</div><aside class="mm-promo"><img src="images/1era%20seccion/techo-de-lamina-galvanizada.webp" alt="Techo de lámina" loading="lazy"><p>¿No encuentras lo que buscas? Te ayudamos a elegir y cotizar.</p>${WA_NUM?waBtn('Hola, quiero cotizar productos para mi proyecto.','Cotizar por WhatsApp'):''}<a class="btn btn-ghost" href="#productos">Ver todos los productos</a></aside></div>
+  <div class="mm-m">${FAMS.map(f=>`<details><summary>${esc(f.n)}</summary>${f.cats.map(c=>`<details><summary>${esc(c.n)}</summary><ul>${c.prods.map(p=>`<li><a href="${p.hash}">${esc(p.n)}</a></li>`).join('')}</ul></details>`).join('')}<a class="mm-all" href="${f.hash}">Ver todo ${esc(f.n)} →</a></details>`).join('')}<a class="mm-all" href="#productos">Ver todos los productos →</a></div>`;
+  hd.append(mm);tr.setAttribute('aria-haspopup','true');tr.setAttribute('aria-expanded','false');tr.insertAdjacentHTML('beforeend',' <span aria-hidden="true">▾</span>');
+  const open=v=>{mm.classList.toggle('open',v);tr.setAttribute('aria-expanded',v);if(v)hd.classList.remove('hid')},desk=()=>matchMedia('(min-width:1000px) and (hover:hover)').matches;
+  tr.addEventListener('click',e=>{e.preventDefault();open(!mm.classList.contains('open'))});
+  tr.parentNode.addEventListener('mouseenter',()=>desk()&&open(true));
+  hd.addEventListener('mouseleave',()=>desk()&&open(false));
+  mm.querySelectorAll('.mm-f button').forEach(b=>{const s=()=>{mm.querySelectorAll('.mm-f button,.mm-p').forEach(x=>x.classList.toggle('on',x.dataset.f===b.dataset.f))};b.addEventListener('mouseenter',s);b.addEventListener('click',s)});
+  document.addEventListener('click',e=>{if(!hd.contains(e.target)||e.target.closest('.mm a'))open(false)});
+  addEventListener('keydown',e=>{if(e.key==='Escape')open(false)});addEventListener('hashchange',()=>open(false));
+}
+})();</script>

@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -411,7 +410,7 @@ html.pp-lock body{overflow:hidden}
     <a href="#top" class="brand" aria-label="Láminas Especializadas - inicio"><img src="images/logo/logo.webp" alt="Láminas Especializadas"></a>
     <nav aria-label="Principal"><ul>
       <li><a href="#catalogo">Catálogo</a></li>
-      <li><a href="#productos">Productos</a></li>
+      <li><a href="catalogo.html#productos">Productos</a></li>
       <li><a href="#selector">¿Qué lámina necesito?</a></li>
       <li><a href="#logistica">Entregas</a></li>
       <li><a href="#proyectos">Proyectos</a></li>
@@ -468,7 +467,7 @@ html.pp-lock body{overflow:hidden}
 
 <section id="catalogo">
   <div class="wrap">
-    <div class="sec-head"><p class="eyebrow">Catálogo por material</p><h2>Encuentra tu lámina</h2><p>Elige un perfil para ver su forma. Abre su ficha completa o cotiza directo por WhatsApp.</p><a class="btn btn-line" style="margin-top:18px" href="#productos">Ver todos los productos</a></div>
+    <div class="sec-head"><p class="eyebrow">Catálogo por material</p><h2>Encuentra tu lámina</h2><p>Elige un perfil para ver su forma. Abre su ficha completa o cotiza directo por WhatsApp.</p><a class="btn btn-line" style="margin-top:18px" href="catalogo.html#productos">Ver todos los productos</a></div>
     <div class="show">
       <ul class="plist" id="plist" role="tablist" aria-label="Perfiles"></ul>
       <div class="stage" id="stage" aria-live="polite">
@@ -567,7 +566,7 @@ html.pp-lock body{overflow:hidden}
   <div class="wrap">
     <h2>¿Listo para techar tu proyecto? Cotiza hoy.</h2>
     <a class="btn btn-primary" data-wa="Hola, estoy listo para cotizar mi proyecto de techado." href="#" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
-    <div class="cross"><a href="#catalogo">Explorar perfiles acanalados</a><a href="#productos">Ver todos los productos</a><a href="#cotizador">Cotizar mi proyecto</a></div>
+    <div class="cross"><a href="#catalogo">Explorar perfiles acanalados</a><a href="catalogo.html#productos">Ver todos los productos</a><a href="#cotizador">Cotizar mi proyecto</a></div>
   </div>
 </section>
 
@@ -901,7 +900,7 @@ ov.addEventListener('click',e=>{const t=e.target.closest('[data-close],[data-go]
   if(t.matches('#mainWa'))return;
   e.preventDefault();
   if('close' in t.dataset)return location.hash='#catalogo';
-  if('go' in t.dataset)return location.hash=t.dataset.go?'#producto-'+t.dataset.go:'#productos';
+  if('go' in t.dataset)return location.href=t.dataset.go?'#producto-'+t.dataset.go:'catalogo.html#productos';
   if('msg' in t.dataset)return window.open(waLink(t.dataset.msg),'_blank','noopener');
   if('fq' in t.dataset){const f=t.parentNode;t.setAttribute('aria-expanded',f.classList.toggle('open'));return}
   if('view' in t.dataset){S.v=+t.dataset.view;return gal()}
