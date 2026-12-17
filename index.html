@@ -34,7 +34,7 @@ section{padding:96px 0}
 .wa{width:17px;height:17px;flex:none}
 
 /* header */
-header{position:sticky;top:0;z-index:50;background:rgba(174,25,22,.96);backdrop-filter:blur(10px);border-bottom:1px solid #8E1512}
+header{position:sticky;top:0;z-index:50;background:rgba(174,25,22,.96);border-bottom:1px solid #8E1512;overflow:visible}
 .nav-row{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand actions" "nav nav";align-items:center;gap:8px 24px;padding-top:8px;padding-bottom:8px}
 .brand{grid-area:brand;display:flex}
 .brand img{width:min(420px,calc(100vw - 40px));height:68px;object-fit:contain;object-position:left center}
@@ -50,14 +50,27 @@ nav a:hover{opacity:1}nav a:hover::after{transform:scaleX(1)}
 .mega{position:relative}
 .mega>a{display:flex;align-items:center;gap:5px}
 .mega>a::before{content:"";display:inline-block;width:6px;height:6px;border-right:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(45deg) translateY(-2px)}
-.mega-menu{position:absolute;top:calc(100% + 14px);left:50%;display:grid;grid-template-columns:repeat(2,minmax(150px,1fr));gap:8px 18px;width:340px;padding:18px;background:#fff;border-radius:8px;box-shadow:0 14px 35px rgba(0,0,0,.22);opacity:0;visibility:hidden;transform:translate(-50%,8px);transition:.2s}
-.mega:hover .mega-menu,.mega:focus-within .mega-menu{opacity:1;visibility:visible;transform:translate(-50%,0)}
-.mega-menu a{color:var(--ink);font-size:.86rem;padding:5px 0;white-space:nowrap;opacity:1}
-.mega-menu a::after{display:none}
-.mega-menu a:hover{color:var(--red)}
+.mega-menu{position:fixed;z-index:49;top:var(--header-height,145px);left:0;right:0;bottom:0;width:100%;overflow:auto;background:#f8f8f6;color:var(--ink);box-shadow:0 18px 45px rgba(0,0,0,.25);opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-12px);transition:.22s}
+.mega.open .mega-menu,.mega:hover .mega-menu,.mega:focus-within .mega-menu{opacity:1;visibility:visible;pointer-events:auto;transform:none}
+.mega-menu-inner{width:min(1400px,100%);margin:0 auto;padding:28px 34px 50px}
+.mega-menu-top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-bottom:18px;border-bottom:1px solid #d8d8d8}
+.mega-menu-top h2{font-family:var(--d);font-size:2.1rem}
+.mega-menu-top a{color:var(--red);font-weight:700;font-size:.9rem}
+.mega-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:start;gap:28px 38px;padding-top:24px}
+.mega-family{break-inside:avoid}
+.mega-family h3{font-family:var(--d);font-size:1.35rem;margin-bottom:10px;text-transform:uppercase}
+.mega-family h3 a{color:var(--ink)}
+.mega-category{margin-top:12px}
+.mega-category h4{font-family:var(--b);font-size:.82rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:5px;color:var(--red)}
+.mega-category h4 a{color:var(--red)}
+.mega-category ul{list-style:none}
+.mega-category li a{display:block;padding:3px 0;font-size:.82rem;line-height:1.25;color:#444;opacity:1}
+.mega-category li a::after,.mega-menu a::after{display:none}
+.mega-category li a:hover,.mega-family h3 a:hover{color:var(--red)}
 @media(max-width:1100px){.phones{gap:6px}.phone-link{font-size:.84rem}.header-right .btn-primary{padding:10px 14px}}
 @media(max-width:900px){.nav-row{grid-template-columns:1fr;grid-template-areas:"brand" "actions" "nav";justify-items:center}.header-right{justify-content:center;flex-wrap:wrap}.phones{justify-content:center;flex-wrap:wrap}}
-@media(max-width:700px){.brand img{width:min(300px,calc(100vw - 40px));height:60px}.nav-row{gap:6px}.header-right{gap:8px}.header-right .btn-primary{padding:9px 14px}.phones{width:100%;gap:4px 10px}.phone-link{font-size:.82rem}.mega-menu{left:0;width:min(340px,calc(100vw - 40px));transform:translate(0,8px)}.mega:hover .mega-menu,.mega:focus-within .mega-menu{transform:translate(0,0)}nav ul{gap:6px 16px}}
+@media(max-width:900px){.mega-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.brand img{width:min(300px,calc(100vw - 40px));height:60px}.nav-row{gap:6px}.header-right{gap:8px}.header-right .btn-primary{padding:9px 14px}.phones{width:100%;gap:4px 10px}.phone-link{font-size:.82rem}.mega-grid{grid-template-columns:1fr}.mega-menu-inner{padding:22px 20px 40px}nav ul{gap:6px 16px}}
 
 /* hero */
 .dark{background:var(--ink);color:#fff}
@@ -429,21 +442,23 @@ html.pp-lock body{overflow:hidden}
 .pgh{padding:34px 0 0}.pgh h1{font-size:clamp(2.8rem,6vw,5rem);font-weight:900;text-transform:uppercase}
 @media(max-width:900px){.pp-top{grid-template-columns:1fr}.specs,.cmp{grid-template-columns:1fr 1fr}.acc{grid-template-columns:1fr 1fr}.uses,.pgrid{grid-template-columns:1fr}}
 </style>
+<script src="catalog-data.js"></script>
 </head>
 <body>
 <header>
   <div class="wrap nav-row">
     <a href="#top" class="brand" aria-label="Láminas Especializadas - inicio"><img src="images/logo/logo.webp" alt="Láminas Especializadas"></a>
     <nav aria-label="Principal"><ul>
-      <li class="mega"><a href="catalogo.html#productos">Productos</a><div class="mega-menu" aria-label="Productos">
-        <a href="catalogo.html#productos">Todos los productos</a>
-        <a href="catalogo.html#producto-r-91-5">Lámina R-91.5</a>
-        <a href="catalogo.html#producto-r-72">Lámina R-72</a>
-        <a href="catalogo.html#producto-r-101">Lámina R-101</a>
-        <a href="catalogo.html#producto-r-90">Lámina R-90</a>
-        <a href="catalogo.html#producto-losacero-25">Losacero 25</a>
-        <a href="catalogo.html#producto-galvateja">Galvateja</a>
-      </div></li>
+      <li class="mega"><a href="catalogo.html#productos" id="productsMenuToggle" aria-expanded="false">Productos</a>
+        <div class="mega-menu" id="productsMegaMenu" aria-label="Catálogo completo">
+          <div class="mega-menu-inner">
+            <div class="mega-menu-top"><h2>Catálogo de productos</h2><a href="catalogo.html#productos">Ver todos los productos →</a></div>
+            <div class="mega-grid" id="productsMegaGrid">
+              <div class="mega-family"><h3><a href="catalogo.html#productos">Productos disponibles</a></h3><p>Cargando catálogo completo…</p></div>
+            </div>
+          </div>
+        </div>
+      </li>
       <li><a href="#proyectos">Proyectos</a></li>
       <li><a href="#nosotros">Nosotros</a></li>
     </ul></nav>
@@ -645,6 +660,43 @@ function setFloatWa(open){floatWaMenu.classList.toggle('open',open);floatWaMenu.
 floatWaButton.addEventListener('click',()=>setFloatWa(!floatWaMenu.classList.contains('open')));
 document.addEventListener('click',e=>{if(!e.target.closest('.float-wa-wrap'))setFloatWa(false)});
 addEventListener('keydown',e=>{if(e.key==='Escape')setFloatWa(false)});
+
+const headerEl=$('header'),productsMenu=$('.mega'),productsToggle=$('#productsMenuToggle'),productsMega=$('#productsMegaMenu'),productsGrid=$('#productsMegaGrid');
+function updateHeaderHeight(){document.documentElement.style.setProperty('--header-height',headerEl.getBoundingClientRect().height+'px')}
+updateHeaderHeight();addEventListener('resize',updateHeaderHeight);if('ResizeObserver'in window)new ResizeObserver(updateHeaderHeight).observe(headerEl);
+function setProductsMenu(open){productsMenu.classList.toggle('open',open);productsToggle.setAttribute('aria-expanded',String(open))}
+productsToggle.addEventListener('mouseenter',()=>{if(matchMedia('(hover:hover)').matches)setProductsMenu(true)});
+productsMega.addEventListener('mouseleave',()=>{if(matchMedia('(hover:hover)').matches)setProductsMenu(false)});
+productsToggle.addEventListener('click',e=>{
+  e.preventDefault();
+  setProductsMenu(!productsMenu.classList.contains('open'));
+});
+document.addEventListener('click',e=>{if(!e.target.closest('.mega'))setProductsMenu(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape')setProductsMenu(false)});
+const catalogSlug=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const catalogEsc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+async function loadCatalogMega(){
+  try{
+    let raw=window.CATALOG_RAW;
+    if(!raw){
+      const html=await (await fetch('catalogo.html')).text();
+      raw=(html.match(/const RAW=`([\s\s]*?)`;/)||[])[1];
+    }
+    if(!raw)throw new Error('No se encontró el catálogo');
+    let family=null,category=null;
+    const families=[];
+    raw.trim().split('\n').forEach(line=>{
+      line=line.trim();if(!line)return;
+      if(line.startsWith('# ')&&!line.startsWith('## ')){family={name:line.slice(2).trim(),slug:catalogSlug(line.slice(2).trim()),categories:[]};families.push(family);category=null}
+      else if(line.startsWith('## ')){category={name:line.slice(3).trim(),slug:catalogSlug(line.slice(3).trim()),products:[]};if(family)family.categories.push(category)}
+      else if(family&&category){const name=(line.split('|')[0]||'').trim();if(name)category.products.push({name,slug:catalogSlug(name)})}
+    });
+    productsGrid.innerHTML=families.map(f=>`<section class="mega-family"><h3><a href="catalogo.html#/${f.slug}">${catalogEsc(f.name)}</a></h3>${f.categories.map(c=>`<div class="mega-category"><h4><a href="catalogo.html#/${f.slug}/${c.slug}">${catalogEsc(c.name)}</a></h4><ul>${c.products.map(p=>`<li><a href="catalogo.html#/${f.slug}/${c.slug}/${p.slug}">${catalogEsc(p.name)}</a></li>`).join('')}</ul></div>`).join('')}</section>`).join('');
+  }catch(e){
+    productsGrid.innerHTML='<div class="mega-family"><h3><a href="catalogo.html#productos">Catálogo completo</a></h3><p>No fue posible cargar el listado automático. <a href="catalogo.html#productos">Abrir catálogo</a>.</p></div>';
+  }
+}
+loadCatalogMega();
 
 /* ---- Hero: lámina viva que reacciona a la luz del cursor ---- */
 (function(){
