@@ -37,17 +37,27 @@ section{padding:96px 0}
 header{position:sticky;top:0;z-index:50;background:rgba(174,25,22,.96);backdrop-filter:blur(10px);border-bottom:1px solid #8E1512}
 .nav-row{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand actions" "nav nav";align-items:center;gap:8px 24px;padding-top:8px;padding-bottom:8px}
 .brand{grid-area:brand;display:flex}
-.brand img{width:min(420px,calc(100vw - 40px));height:68px;object-fit:cover;object-position:center}
+.brand img{width:min(420px,calc(100vw - 40px));height:68px;object-fit:contain;object-position:left center}
 nav{grid-area:nav}
-nav ul{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 30px;list-style:none}
+nav ul{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px 30px;list-style:none}
 nav a{font-size:.92rem;font-weight:500;color:#fff;opacity:.85;position:relative;padding:2px 0}
 nav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .3s}
 nav a:hover{opacity:1}nav a:hover::after{transform:scaleX(1)}
-.header-right{grid-area:actions;display:flex;align-items:center;gap:18px}
-.phone-link{font-weight:600;font-size:.92rem;color:#fff}
+.header-right{grid-area:actions;display:flex;align-items:center;justify-content:flex-end;gap:14px}
+.phones{display:flex;align-items:center;gap:10px}
+.phone-link{font-weight:600;font-size:.95rem;color:#fff;white-space:nowrap}
 .header-right .btn-primary{background:#fff;color:var(--red);box-shadow:none;padding:11px 20px}
-@media(max-width:900px){.phone-link{display:none}}
-@media(max-width:700px){.nav-row{grid-template-columns:1fr;grid-template-areas:"brand" "actions" "nav";justify-items:center}nav ul{gap:6px 16px}}
+.mega{position:relative}
+.mega>a{display:flex;align-items:center;gap:5px}
+.mega>a::before{content:"";display:inline-block;width:6px;height:6px;border-right:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(45deg) translateY(-2px)}
+.mega-menu{position:absolute;top:calc(100% + 14px);left:50%;display:grid;grid-template-columns:repeat(2,minmax(150px,1fr));gap:8px 18px;width:340px;padding:18px;background:#fff;border-radius:8px;box-shadow:0 14px 35px rgba(0,0,0,.22);opacity:0;visibility:hidden;transform:translate(-50%,8px);transition:.2s}
+.mega:hover .mega-menu,.mega:focus-within .mega-menu{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.mega-menu a{color:var(--ink);font-size:.86rem;padding:5px 0;white-space:nowrap;opacity:1}
+.mega-menu a::after{display:none}
+.mega-menu a:hover{color:var(--red)}
+@media(max-width:1100px){.phones{gap:6px}.phone-link{font-size:.84rem}.header-right .btn-primary{padding:10px 14px}}
+@media(max-width:900px){.nav-row{grid-template-columns:1fr;grid-template-areas:"brand" "actions" "nav";justify-items:center}.header-right{justify-content:center;flex-wrap:wrap}.phones{justify-content:center;flex-wrap:wrap}}
+@media(max-width:700px){.brand img{width:min(300px,calc(100vw - 40px));height:60px}.nav-row{gap:6px}.header-right{gap:8px}.header-right .btn-primary{padding:9px 14px}.phones{width:100%;gap:4px 10px}.phone-link{font-size:.82rem}.mega-menu{left:0;width:min(340px,calc(100vw - 40px));transform:translate(0,8px)}.mega:hover .mega-menu,.mega:focus-within .mega-menu{transform:translate(0,0)}nav ul{gap:6px 16px}}
 
 /* hero */
 .dark{background:var(--ink);color:#fff}
@@ -214,9 +224,25 @@ footer{background:#141517;color:var(--steel);padding:22px 0 calc(22px + env(safe
 .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;align-items:center}
 .foot .brand img{filter:brightness(0) invert(1);height:56px}
 
-.float-wa{position:fixed;right:24px;bottom:calc(24px + env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.3);z-index:60;transition:transform .2s}
+.float-wa-wrap{position:fixed;right:24px;bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:60}
+.float-wa{width:58px;height:58px;border:0;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.3);cursor:pointer;transition:transform .2s}
 .float-wa:hover{transform:scale(1.08)}
 .float-wa svg{width:28px;height:28px}
+.float-wa-menu{position:absolute;right:0;bottom:70px;width:min(390px,calc(100vw - 48px));max-height:min(610px,75vh);overflow-y:auto;padding:16px;background:#fff;border-radius:16px;box-shadow:0 16px 38px rgba(0,0,0,.28);opacity:0;visibility:hidden;transform:translateY(10px);transition:.2s;scrollbar-width:thin}
+.float-wa-menu.open{opacity:1;visibility:visible;transform:translateY(0)}
+.float-wa-menu-head{padding:2px 2px 12px;border-bottom:1px solid #ececec;margin-bottom:12px}
+.float-wa-menu-head strong{display:block;font-family:var(--d);font-size:1.35rem;color:var(--ink)}
+.float-wa-menu-head span{display:block;color:var(--gray);font-size:.78rem;margin-top:2px}
+.agent-card{display:grid;grid-template-columns:76px 1fr auto;gap:12px;align-items:center;padding:12px;margin-bottom:10px;border:1px solid #e7e7e7;border-radius:12px;color:var(--ink);background:#fff;transition:.2s}
+.agent-card:last-child{margin-bottom:0}
+.agent-card:hover{border-color:#25D366;box-shadow:0 8px 22px rgba(0,0,0,.09);transform:translateY(-2px)}
+.agent-card img{width:76px;height:76px;border-radius:10px;object-fit:cover;background:#ececec}
+.agent-card-info{min-width:0}
+.agent-card-info h4{font-family:var(--b);font-size:.98rem;font-weight:700;line-height:1.1}
+.agent-card-info p{font-size:.78rem;color:var(--gray);line-height:1.25;margin-top:5px}
+.agent-card-phone{display:block;font-size:.78rem;font-weight:700;color:#128C7E;margin-top:7px;white-space:nowrap}
+.agent-card-action{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#25D366;color:#fff;font-size:1.1rem}
+@media(max-width:700px){.float-wa-wrap{right:14px}.float-wa-menu{right:0;width:min(390px,calc(100vw - 28px))}.agent-card{grid-template-columns:68px 1fr 36px}.agent-card img{width:68px;height:68px}}
 @media(max-width:600px){section{padding:64px 0}.wrap{padding:0 20px}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}.marcas-track{animation:none!important}.hero h1 .ln span{transform:none}}
 </style>
@@ -409,15 +435,24 @@ html.pp-lock body{overflow:hidden}
   <div class="wrap nav-row">
     <a href="#top" class="brand" aria-label="Láminas Especializadas - inicio"><img src="images/logo/logo.webp" alt="Láminas Especializadas"></a>
     <nav aria-label="Principal"><ul>
-      <li><a href="#catalogo">Catálogo</a></li>
-      <li><a href="catalogo.html#productos">Productos</a></li>
-      <li><a href="#selector">¿Qué lámina necesito?</a></li>
-      <li><a href="#logistica">Entregas</a></li>
+      <li class="mega"><a href="catalogo.html#productos">Productos</a><div class="mega-menu" aria-label="Productos">
+        <a href="catalogo.html#productos">Todos los productos</a>
+        <a href="catalogo.html#producto-r-91-5">Lámina R-91.5</a>
+        <a href="catalogo.html#producto-r-72">Lámina R-72</a>
+        <a href="catalogo.html#producto-r-101">Lámina R-101</a>
+        <a href="catalogo.html#producto-r-90">Lámina R-90</a>
+        <a href="catalogo.html#producto-losacero-25">Losacero 25</a>
+        <a href="catalogo.html#producto-galvateja">Galvateja</a>
+      </div></li>
       <li><a href="#proyectos">Proyectos</a></li>
-      <li><a href="#cobertura">Cobertura</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
     </ul></nav>
     <div class="header-right">
-      <a class="phone-link" href="tel:3310203117">33 1020 3117</a>
+      <div class="phones" aria-label="Teléfonos">
+        <a class="phone-link" href="tel:3319618388">33 1961 8388</a>
+        <a class="phone-link" href="tel:3318088119">33 1808 8119</a>
+        <a class="phone-link" href="tel:3310203117">33 1020 3117</a>
+      </div>
       <a class="btn btn-primary" data-wa="Hola, quiero cotizar láminas para mi proyecto." href="#" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5C8.3 21.5 10.1 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-2.8.9.9-2.7-.2-.3C4.4 15.1 4 13.6 4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8z"/></svg>Cotizar por WhatsApp</a>
     </div>
   </div>
@@ -536,7 +571,7 @@ html.pp-lock body{overflow:hidden}
   </div>
 </section>
 
-<section>
+<section id="nosotros">
   <div class="wrap why">
     <div><p class="eyebrow">Por qué comprar con nosotros</p><h2>Lo que nos distingue</h2><p style="color:var(--gray);max-width:34ch">Perfiles especializados y atención enfocada en las necesidades de tu cubierta.</p></div>
     <ul class="wl">
@@ -578,7 +613,24 @@ html.pp-lock body{overflow:hidden}
   </div>
 </footer>
 
-<a class="float-wa" data-wa="Hola, quiero cotizar láminas para mi proyecto." href="#" target="_blank" rel="noopener" aria-label="Cotizar por WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5C8.3 21.5 10.1 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-2.8.9.9-2.7-.2-.3C4.4 15.1 4 13.6 4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.5-.5-1-1.1-1.4-1.7-.1-.2 0-.4.1-.5l.4-.4c.1-.1.2-.3.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.7.7-1 1.5-1 2.4.1 1.1.6 2.2 1.4 3.2 1.5 2 3.3 3.4 5.6 4 .6.2 1.1.2 1.5.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.4-.3z"/></svg></a>
+<div class="float-wa-wrap">
+  <div class="float-wa-menu" id="floatWaMenu" aria-hidden="true">
+    <div class="float-wa-menu-head"><strong>Elige a tu asesor</strong><span>Selecciona al especialista con quien deseas cotizar</span></div>
+    <a class="agent-card" href="https://wa.me/523319618388?text=Hola%2C%20quiero%20cotizar%20l%C3%A1minas." target="_blank" rel="noopener">
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 76 76'%3E%3Crect width='76' height='76' fill='%23ececec'/%3E%3Ccircle cx='38' cy='29' r='13' fill='%23b9b9b9'/%3E%3Cpath d='M15 76c2-18 11-27 23-27s21 9 23 27' fill='%23b9b9b9'/%3E%3C/svg%3E" alt="Foto por agregar">
+      <div class="agent-card-info"><h4>Nombre por definir</h4><p>Especialidad por definir</p><span class="agent-card-phone">33 1961 8388</span></div><span class="agent-card-action" aria-hidden="true">›</span>
+    </a>
+    <a class="agent-card" href="https://wa.me/523318088119?text=Hola%2C%20quiero%20cotizar%20l%C3%A1minas." target="_blank" rel="noopener">
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 76 76'%3E%3Crect width='76' height='76' fill='%23ececec'/%3E%3Ccircle cx='38' cy='29' r='13' fill='%23b9b9b9'/%3E%3Cpath d='M15 76c2-18 11-27 23-27s21 9 23 27' fill='%23b9b9b9'/%3E%3C/svg%3E" alt="Foto por agregar">
+      <div class="agent-card-info"><h4>Nombre por definir</h4><p>Especialidad por definir</p><span class="agent-card-phone">33 1808 8119</span></div><span class="agent-card-action" aria-hidden="true">›</span>
+    </a>
+    <a class="agent-card" href="https://wa.me/523310203117?text=Hola%2C%20quiero%20cotizar%20l%C3%A1minas." target="_blank" rel="noopener">
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 76 76'%3E%3Crect width='76' height='76' fill='%23ececec'/%3E%3Ccircle cx='38' cy='29' r='13' fill='%23b9b9b9'/%3E%3Cpath d='M15 76c2-18 11-27 23-27s21 9 23 27' fill='%23b9b9b9'/%3E%3C/svg%3E" alt="Foto por agregar">
+      <div class="agent-card-info"><h4>Nombre por definir</h4><p>Especialidad por definir</p><span class="agent-card-phone">33 1020 3117</span></div><span class="agent-card-action" aria-hidden="true">›</span>
+    </a>
+  </div>
+  <button class="float-wa" id="floatWaButton" type="button" aria-expanded="false" aria-controls="floatWaMenu" aria-label="Mostrar agentes de ventas por WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5C8.3 21.5 10.1 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-2.8.9.9-2.7-.2-.3C4.4 15.1 4 13.6 4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.5-.5-1-1.1-1.4-1.7-.1-.2 0-.4.1-.5l.4-.4c.1-.1.2-.3.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.7.7-1 1.5-1 2.4.1 1.1.6 2.2 1.4 3.2 1.5 2 3.3 3.4 5.6 4 .6.2 1.1.2 1.5.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.4-.3z"/></svg></button>
+</div>
 
 <div id="pp" role="dialog" aria-modal="true" aria-label="Ficha de producto"></div>
 
@@ -588,6 +640,11 @@ const waLink=m=>"https://wa.me/"+WA+"?text="+encodeURIComponent(m);
 const setWa=(el,m)=>{el.href=waLink(m)};
 const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 $$('[data-wa]').forEach(a=>a.addEventListener('click',e=>setWa(e.currentTarget,a.dataset.wa)));
+const floatWaButton=$('#floatWaButton'),floatWaMenu=$('#floatWaMenu');
+function setFloatWa(open){floatWaMenu.classList.toggle('open',open);floatWaMenu.setAttribute('aria-hidden',String(!open));floatWaButton.setAttribute('aria-expanded',String(open))}
+floatWaButton.addEventListener('click',()=>setFloatWa(!floatWaMenu.classList.contains('open')));
+document.addEventListener('click',e=>{if(!e.target.closest('.float-wa-wrap'))setFloatWa(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape')setFloatWa(false)});
 
 /* ---- Hero: lámina viva que reacciona a la luz del cursor ---- */
 (function(){
